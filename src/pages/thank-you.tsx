@@ -5,7 +5,7 @@ import { useSeo } from '../lib/seo'
 export default function ThankYou() {
   useSeo({
     title: 'Merci pour votre inscription | Hervé Nanfang',
-    description: 'Téléchargez immédiatement votre guide et rejoignez Les Carnets du Musicien Augmenté.',
+    description: 'Votre inscription est confirmée. Téléchargez immédiatement votre guide exclusif et rejoignez Les Carnets du Musicien Augmenté™ d\'Hervé Nanfang.',
     path: '/thank-you',
     robots: 'noindex, follow',
     jsonLd: [

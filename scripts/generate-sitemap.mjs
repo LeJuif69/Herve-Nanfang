@@ -26,6 +26,7 @@ const STATIC_URLS = [
   '/videos',
   '/reservation',
   '/contact',
+  '/cgu',
   '/mentions-legales',
   '/confidentialite',
 ]

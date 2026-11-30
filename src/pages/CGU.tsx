@@ -3,8 +3,8 @@ import { useSeo } from '../lib/seo';
 
 export default function CGU() {
   useSeo({
-    title: 'Conditions générales d\'utilisation',
-    description: 'Conditions générales d\'utilisation du site Hervé Nanfang.',
+    title: 'Conditions générales d\'utilisation | Hervé Nanfang',
+    description: 'Consultez les conditions générales d\'utilisation (CGU) régissant l\'accès au site officiel d\'Hervé Nanfang et à ses services numériques.',
     path: '/cgu',
   });
 

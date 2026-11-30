@@ -40,6 +40,7 @@ const staticRoutes = [
   '/thank-you',
   '/mentions-legales',
   '/confidentialite',
+  '/cgu',
 ]
 
 function escapeHtml(value) {
