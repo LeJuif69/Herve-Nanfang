@@ -58,6 +58,14 @@ test('legal marks use ™ and not unverified ® registrations', async ({ page })
   const body = page.locator('body')
   await expect(body).toContainText('LES ZIKOS™')
   await expect(body).toContainText('hello@hervenanfang.art')
+  await expect(page.getByRole('link', { name: 'squarespace.com' })).toHaveAttribute(
+    'href',
+    'https://www.squarespace.com',
+  )
+  await expect(page.getByRole('link', { name: 'vercel.com' })).toHaveAttribute(
+    'href',
+    'https://vercel.com',
+  )
   await expect(body).not.toContainText('Document à valider juridiquement')
   await expect(body).not.toContainText('®')
   await expect(body).not.toContainText('Alaiz Music')

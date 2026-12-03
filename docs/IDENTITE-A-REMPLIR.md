@@ -22,6 +22,7 @@ Les titres SEO, données structurées, sitemap et kit presse doivent être véri
 | Champ | Valeur |
 |---|---|
 | Nom de domaine définitif | https://hervenanfang.art |
+| Gestionnaire du nom de domaine | [Squarespace](https://www.squarespace.com) |
 | Variante avec `www` (oui / non) | Non — utiliser l’URL canonique ci-dessus |
 | Domaine actuel s'il diffère | Aucun |
 
@@ -132,7 +133,7 @@ identiques sur ces profils ? (voir `docs/IDENTITE-VISUELLE.md`)
 |---|---|
 | Identité centrale & éditeur | Hervé Nanfang |
 | Concept fondateur fédérateur | A Laiz Ô Pays |
-| Hébergeur | Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA |
+| Hébergeur, déploiement et diffusion | Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA ([vercel.com](https://vercel.com)) |
 | Droit applicable | Droit camerounais |
 | RCCM / Numéro de contribuable | Délivré sur demande administrative / contractuelle |
 

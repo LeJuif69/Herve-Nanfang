@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react'
 import PageHero from '../components/PageHero'
 import { Body, Display, Reveal, Rule, Section } from '../components/ui'
 import { CANONICAL_IDENTITY } from '../data/identity'
@@ -7,7 +8,7 @@ import { useSeo } from '../lib/seo'
 
 type Kind = 'mentions' | 'confidentialite'
 
-const CONTENT: Record<Kind, { title: string; eyebrow: string; path: string; lead: string; blocks: { h: string; p: string[] }[] }> = {
+const CONTENT: Record<Kind, { title: string; eyebrow: string; path: string; lead: string; blocks: { h: string; p: ReactNode[] }[] }> = {
   mentions: {
     title: 'Mentions légales',
     eyebrow: 'Informations légales',
@@ -23,9 +24,25 @@ const CONTENT: Record<Kind, { title: string; eyebrow: string; path: string; lead
         ],
       },
       {
-        h: 'Hébergement',
+        h: 'Nom de domaine et hébergement',
         p: [
-          'Le site est hébergé par Vercel Inc., situé au 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis (plateforme Cloud globale sécurisée avec certificat SSL/TLS haute sécurité). Site officiel : https://vercel.com.',
+          <>
+            Le nom de domaine <strong>hervenanfang.art</strong> est enregistré et administré auprès de Squarespace.
+            Site du gestionnaire de domaine :{' '}
+            <a href="https://www.squarespace.com" target="_blank" rel="noopener noreferrer" className="text-gold underline underline-offset-4">
+              squarespace.com
+            </a>
+            .
+          </>,
+          <>
+            L’hébergement technique, le déploiement et la diffusion du site sont assurés par Vercel Inc., plateforme
+            d’infrastructure web et de déploiement cloud située aux États-Unis (440 N Barranca Ave #4133, Covina, CA
+            91723). Site de l’hébergeur :{' '}
+            <a href="https://vercel.com" target="_blank" rel="noopener noreferrer" className="text-gold underline underline-offset-4">
+              vercel.com
+            </a>
+            .
+          </>,
         ],
       },
       {
@@ -138,8 +155,8 @@ export default function Legal({ kind }: { kind: Kind }) {
                   {b.h}
                 </Display>
                 <div className="mt-5 space-y-4">
-                  {b.p.map((para) => (
-                    <Body key={para}>{para}</Body>
+                  {b.p.map((para, paragraphIndex) => (
+                    <Body key={paragraphIndex}>{para}</Body>
                   ))}
                 </div>
               </div>
