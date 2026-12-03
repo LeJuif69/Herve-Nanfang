@@ -3,7 +3,7 @@ import affichePianobariste from '../assets/affiche-pianobariste.webp'
 import liveScenePiano from '../assets/live-scene-piano.jpeg'
 import liveBand from '../assets/live-band.webp'
 import portraitStudio from '../assets/portrait.webp'
-import { MASTER_IDENTITY } from '../data/identity'
+import { IDENTITY, MASTER_IDENTITY } from '../data/identity'
 import { SITE } from '../data/site'
 import { trackContactMethodClick, trackEpkDownload } from '../lib/ad-pixels'
 
@@ -433,14 +433,13 @@ export default function PressMediaKit() {
           </div>
           <div className="flex flex-wrap items-center gap-3">
             <a
-              href="https://canva.link/2l6atbuzkax2k6g"
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => trackEpkDownload('portfolio-canva')}
+              href={IDENTITY.dossierPdfUrl}
+              download="Dossier_Herve_Nanfang_v1.0.pdf"
+              onClick={() => trackEpkDownload('dossier-presentation-pdf')}
               className="inline-flex items-center gap-2 border border-gold bg-gold px-4 py-2.5 text-xs font-bold uppercase tracking-wider text-ink transition-all hover:bg-gold-2 hover:shadow-lg hover:shadow-gold/20"
             >
-              <span>Portfolio & CV Interactif (Canva)</span>
-              <span>↗</span>
+              <span>Télécharger le dossier de présentation (PDF)</span>
+              <span>↓</span>
             </a>
             <a
               href={`mailto:${SITE.emailContact}?subject=[Presse%20%2F%20Media]%20Demande%20d%27interview%20ou%20visuels`}

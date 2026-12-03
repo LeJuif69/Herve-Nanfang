@@ -518,7 +518,6 @@ export const MASTER_IDENTITY = {
    */
   liensOfficiels: [
     { plateforme: 'Site', href: 'https://hervenanfang.art', verifie: true },
-    { plateforme: 'Portfolio', href: 'https://canva.link/2l6atbuzkax2k6g', verifie: true },
     { plateforme: 'LinkedIn', href: 'https://www.linkedin.com/in/herve-nanfang-317bb2b1/', verifie: true },
     { plateforme: 'Facebook', href: 'https://www.facebook.com/herve.nanfang.officiel/', verifie: true },
     { plateforme: 'YouTube', href: 'https://www.youtube.com/@herve_nanfang', verifie: true },
@@ -590,7 +589,7 @@ export const IDENTITY = {
   roles: MASTER_IDENTITY.identite.roles,
   rolesLine: MASTER_IDENTITY.identite.rolesLine,
   city: MASTER_IDENTITY.identite.base,
-  portfolioUrl: 'https://canva.link/2l6atbuzkax2k6g',
+  dossierPdfUrl: '/cv/Dossier_Herve_Nanfang_v1.0.pdf',
 
   seoTitle: MASTER_IDENTITY.positionnement.seoTitle,
   seoTitleSecondaire: MASTER_IDENTITY.positionnement.seoTitleSecondaire,

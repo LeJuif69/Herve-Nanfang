@@ -17,7 +17,7 @@ import {
   Stat,
   Tag,
 } from '../components/ui'
-import { MASTER_IDENTITY } from '../data/identity'
+import { IDENTITY, MASTER_IDENTITY } from '../data/identity'
 import { PILLARS } from '../data/site'
 import { ARTICLE_SUMMARIES } from '../data/article-summaries'
 import { breadcrumbSchema, personSchema } from '../lib/schema'
@@ -25,6 +25,7 @@ import { useSeo } from '../lib/seo'
 import CareerTimeline from '../components/CareerTimeline'
 import PressMediaKit from '../components/PressMediaKit'
 import { useLiveMedia } from '../lib/useLiveContent'
+import { trackEpkDownload } from '../lib/ad-pixels'
 
 export default function About() {
   const portraitMedia = useLiveMedia('med-about-portrait', portrait, 50, 28)
@@ -65,13 +66,13 @@ export default function About() {
           </div>
           <div className="flex flex-wrap items-center gap-3 pt-2">
             <a
-              href="https://canva.link/2l6atbuzkax2k6g"
-              target="_blank"
-              rel="noopener noreferrer"
+              href={IDENTITY.dossierPdfUrl}
+              download="Dossier_Herve_Nanfang_v1.0.pdf"
+              onClick={() => trackEpkDownload('dossier-presentation-pdf')}
               className="inline-flex items-center gap-2 border border-gold bg-gold/90 px-4 py-2 text-xs font-bold uppercase tracking-wider text-ink transition-all hover:bg-gold hover:shadow-md hover:shadow-gold/20"
             >
-              <span>Portfolio & CV Officiel (Canva)</span>
-              <span>↗</span>
+              <span>Télécharger le dossier de présentation (PDF)</span>
+              <span>↓</span>
             </a>
             <a
               href="#chronologie"
