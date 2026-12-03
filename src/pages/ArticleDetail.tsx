@@ -2,7 +2,6 @@ import { Link, useParams } from 'react-router-dom'
 import PageHero from '../components/PageHero'
 import AdSenseUnit from '../components/AdSenseUnit'
 import ArticleShareBar from '../components/ArticleShareBar'
-import JournalLeadMagnet from '../components/JournalLeadMagnet'
 import ArticleTOC from '../components/ArticleTOC'
 import ArticleAuthor from '../components/ArticleAuthor'
 import ArticleFAQ, { type FaqItem } from '../components/ArticleFAQ'
@@ -287,12 +286,6 @@ export default function ArticleDetail() {
               title={article.title}
               excerpt={article.excerpt}
               slug={article.slug}
-            />
-
-            {/* Boîte de capture Lead Magnet — Les Carnets Privés du Musicien Augmenté */}
-            <JournalLeadMagnet
-              sourceArticle={`Article ${article.num} : ${article.title}`}
-              className="my-10"
             />
 
             {/* Encart publicitaire AdSense officiel */}

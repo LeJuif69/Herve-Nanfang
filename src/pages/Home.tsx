@@ -2,7 +2,6 @@ import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import liveScene from '../assets/live-scene-piano.webp'
 import HomeFeaturedVideos from '../components/HomeFeaturedVideos'
-import LeadMagnetForm from '../components/LeadMagnetForm'
 import SoundWaveCanvas from '../components/SoundWaveCanvas'
 import {
   ArrowLink,
@@ -924,17 +923,6 @@ export default function Home() {
       {/* VIDÉO LIVE & FORMATS SCÉNIQUES (EQUILIBRÉ)                               */}
       {/* ========================================================================= */}
       <HomeFeaturedVideos chapterNum="05" />
-      {/* Lead Magnet Section */}
-      <Section tone="dark" className="py-12" id="lead-magnet">
-        <Container>
-          <Eyebrow>Obtenez votre guide gratuit</Eyebrow>
-          <Display size="lg" className="mb-6">
-            Rejoignez les Carnets privés et recevez l’Extrait Officiel du Manuel LES ZIKOS®
-          </Display>
-          <LeadMagnetForm />
-        </Container>
-      </Section>
-
       {/* ========================================================================= */}
       {/* NIVEAU 3 : CONVERSION DIRECTE — 4 PARCOURS SUR /reservation              */}
       {/* ========================================================================= */}

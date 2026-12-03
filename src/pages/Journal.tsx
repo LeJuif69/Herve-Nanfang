@@ -1,7 +1,6 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import PageHero from '../components/PageHero'
-import JournalLeadMagnet from '../components/JournalLeadMagnet'
 import AdSenseUnit from '../components/AdSenseUnit'
 import {
   ArrowLink,
@@ -258,14 +257,10 @@ export default function Journal() {
         </div>
       </Section>
 
-      {/* ===== SECTION CAPTURE PROSPECTS / ÉDITION PRIVÉE ===== */}
+      {/* ===== EMPLACEMENT PUBLICITAIRE ===== */}
       <Section tone="dark">
         <Reveal>
           <div className="max-w-4xl mx-auto">
-            <JournalLeadMagnet
-              sourceArticle="Page Sommaire du Journal"
-              className="my-6"
-            />
             <div className="mt-8">
               <AdSenseUnit />
             </div>
