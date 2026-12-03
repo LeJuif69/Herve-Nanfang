@@ -1,10 +1,11 @@
 import { Btn, Container, Display, Eyebrow, Lead, Section } from '../components/ui'
+import { CANONICAL_IDENTITY } from '../data/identity'
 import { useSeo } from '../lib/seo'
 
 export default function ThankYou() {
   useSeo({
     title: 'Livrable momentanément indisponible | Hervé Nanfang',
-    description: 'Le formulaire d’inscription et le téléchargement de l’extrait LES ZIKOS® sont temporairement suspendus.',
+    description: `Le formulaire d’inscription et le téléchargement de ${CANONICAL_IDENTITY.deliverableTitle} sont temporairement suspendus.`,
     path: '/thank-you',
     robots: 'noindex, follow',
     jsonLd: [
@@ -12,7 +13,7 @@ export default function ThankYou() {
         '@context': 'https://schema.org',
         '@type': 'WebPage',
         name: 'Livrable momentanément indisponible',
-        description: 'Le téléchargement de l’extrait LES ZIKOS® est temporairement suspendu.',
+        description: `Le téléchargement de ${CANONICAL_IDENTITY.deliverableTitle} est temporairement suspendu.`,
       },
     ],
   })
@@ -25,7 +26,7 @@ export default function ThankYou() {
           Téléchargement temporairement suspendu
         </Display>
         <Lead className="mt-6 text-ivory/80">
-          L’extrait officiel du manuel LES ZIKOS® est momentanément indisponible.
+          {CANONICAL_IDENTITY.deliverableTitle} est momentanément indisponible.
         </Lead>
 
         <div className="mt-10 rounded-2xl border border-gold/30 bg-ink-2 p-8 shadow-2xl">

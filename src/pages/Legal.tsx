@@ -1,5 +1,6 @@
 import PageHero from '../components/PageHero'
 import { Body, Display, Reveal, Rule, Section } from '../components/ui'
+import { CANONICAL_IDENTITY } from '../data/identity'
 import { SITE } from '../data/site'
 import { breadcrumbSchema } from '../lib/schema'
 import { useSeo } from '../lib/seo'
@@ -30,7 +31,7 @@ const CONTENT: Record<Kind, { title: string; eyebrow: string; path: string; lead
       {
         h: 'Propriété intellectuelle & marques',
         p: [
-          'L’ensemble des contenus de ce site — textes, méthodes pédagogiques, concepts, photographies, affiches, identités visuelles, publications et signes distinctifs (notamment Hervé Nanfang, A Laiz Ô Pays, Le Pianobariste™, A Laiz Academy, Racines Musicales Academy®, Permis de Jouer™, Musicien Augmenté™, LES ZIKOS®, Tswefap, Alaiz Music et Alaiz Patrimoine) — est protégé par le droit d’auteur et les traités internationaux de propriété intellectuelle.',
+          `L’ensemble des contenus de ce site — textes, méthodes pédagogiques, concepts, photographies, affiches, identités visuelles, publications et signes distinctifs (notamment Hervé Nanfang, ${CANONICAL_IDENTITY.marks.founderConcept}, ${CANONICAL_IDENTITY.marks.pianist}, ${CANONICAL_IDENTITY.marks.academy}, ${CANONICAL_IDENTITY.marks.method}, ${CANONICAL_IDENTITY.marks.augmented}, ${CANONICAL_IDENTITY.marks.publication} et Tswefap) — est protégé par le droit d’auteur et les traités internationaux de propriété intellectuelle.`,
           'Toute reproduction, représentation, adaptation ou exploitation, totale ou partielle, sans autorisation écrite préalable de Hervé Nanfang est formellement interdite.',
         ],
       },

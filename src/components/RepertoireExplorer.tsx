@@ -6,6 +6,7 @@ import {
   REPERTOIRE_TOTAL_COUNT,
   type RepertoireSong,
 } from '../data/repertoire'
+import { CANONICAL_IDENTITY } from '../data/identity'
 
 export default function RepertoireExplorer() {
   const [selectedCategory, setSelectedCategory] = useState<string>('all')
@@ -53,15 +54,15 @@ export default function RepertoireExplorer() {
             <div className="flex items-center gap-2">
               <span className="h-2 w-2 rounded-full bg-gold animate-pulse" />
               <span className="font-mono text-xs uppercase tracking-wider text-gold">
-                Corpus Officiel · Le PianoBariste™
+                Corpus officiel · {CANONICAL_IDENTITY.marks.pianist}
               </span>
             </div>
             <h3 className="mt-2 font-display text-2xl text-ivory md:text-3xl">
-              Catalogue Documenté — 441 Titres au Répertoire
+              Catalogue documenté — {REPERTOIRE_TOTAL_COUNT} titres au répertoire
             </h3>
             <p className="mt-3 text-xs leading-relaxed text-ivory/70 md:text-sm">
-              Hervé Nanfang dispose d’un répertoire musical acquis, vaste et évolutif de plus de{' '}
-              <strong className="text-gold font-semibold">440 titres consignés</strong>. Il traverse
+              Hervé Nanfang dispose d’un répertoire musical acquis, vaste et évolutif de{' '}
+              <strong className="text-gold font-semibold">{REPERTOIRE_TOTAL_COUNT} titres consignés</strong>. Il traverse
               10 univers : chanson francophone, pop et classiques anglophones, soul, R&amp;B, rock,
               musiques camerounaises et africaines, afropop, rumba, zouk, reggae, standards de jazz,
               gospel et rap populaire. Cette diversité constitue la base documentée de son activité,

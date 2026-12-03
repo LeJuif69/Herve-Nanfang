@@ -4,6 +4,8 @@
  * Quatre familles de services, avec formules, conditions et modalités de contact.
  */
 
+import { CANONICAL_IDENTITY } from './identity'
+
 export type ServiceTier = {
   label: string
   subtitle: string
@@ -46,17 +48,17 @@ export const SERVICE_OFFERINGS: ServiceOffering[] = [
     title: "Le Pianobariste™",
     tagline: "Piano live pour palaces, événements et lieux de prestige",
     description:
-      "Piano live acoustique ou amplifié, couvrant plus de 440 titres : piano-bar, variété internationale, chanson française, musiques camerounaises et africaines (makossa, afropop, bikutsi), gospel et ambiances lounge. Depuis 2007 dans les hôtels, réceptions et événements privés de Yaoundé et du Cameroun.",
+      `Piano live acoustique ou amplifié, couvrant ${CANONICAL_IDENTITY.counts.repertoire} titres documentés : piano-bar, variété internationale, chanson française, musiques camerounaises et africaines (makossa, afropop, bikutsi), gospel et ambiances lounge. Depuis 2007 dans les hôtels, réceptions et événements privés de Yaoundé et du Cameroun.`,
     tiers: [
       {
         label: "Session Lounge",
         subtitle: "Ambiance feutrée · réception · cocktail",
         duration: "1 h 30 à 2 h",
-        price: "Sur devis (sous 48 h)",
+        price: `Sur devis (sous ${CANONICAL_IDENTITY.responseTime})`,
         features: [
           "Claviers arrangeurs autonomes Yamaha PSR-SX600 & PSR-SX920",
           "Piano à queue de concert sur demande (acheminement & accordage)",
-          "Répertoire piano-bar, variété internationale & française (+440 titres)",
+          `Répertoire piano-bar, variété internationale & française (${CANONICAL_IDENTITY.counts.repertoire} titres documentés)`,
           "Adaptation au tempo de l'événement en temps réel",
           "Sonorisation autonome de proximité incluse (jusqu'à 200 pers.)",
         ],
@@ -65,7 +67,7 @@ export const SERVICE_OFFERINGS: ServiceOffering[] = [
         label: "Soirée Prestige",
         subtitle: "Dîner / Gala / Réception diplomatique",
         duration: "3 à 4 h",
-        price: "Sur devis (sous 48 h)",
+        price: `Sur devis (sous ${CANONICAL_IDENTITY.responseTime})`,
         highlight: true,
         features: [
           "Piano live continu avec pauses concertées",
@@ -91,7 +93,7 @@ export const SERVICE_OFFERINGS: ServiceOffering[] = [
       },
     ],
     conditions: [
-      "Devis personnalisé et chiffré sous 48 h ouvrées selon lieu, durée et format.",
+      `Devis personnalisé et chiffré sous ${CANONICAL_IDENTITY.responseTime} selon lieu, durée et format.`,
       "Déplacements : Yaoundé (local), Cameroun entier (Douala, Kribi, etc.), Afrique centrale et international.",
       "Claviers fournis : Yamaha PSR-SX600 & Yamaha PSR-SX920 (Piano à queue de concert sur demande).",
       "Sonorisation autonome de proximité incluse pour jauges jusqu'à 200 personnes.",
@@ -328,7 +330,7 @@ export const SERVICE_OFFERINGS: ServiceOffering[] = [
     ],
     conditions: [
       "Entretien préalable de cadrage de 30 minutes offert pour valider vos objectifs.",
-      "Devis personnalisé détaillé remis sous 48 heures ouvrées.",
+      `Devis personnalisé détaillé remis sous ${CANONICAL_IDENTITY.responseTime}.`,
       "Délai indicatif : 1 à 3 semaines selon formule ; calendrier arrêté contractuellement.",
       "Transmission de méthodes et modèles réutilisables garantissant votre autonomie.",
       "Disponible en distanciel (visio / partage d'outils) ou en présentiel (Yaoundé & Afrique centrale).",
@@ -336,13 +338,13 @@ export const SERVICE_OFFERINGS: ServiceOffering[] = [
     cases: [
       {
         title: "A Laiz Ô Pays — Architecture d'auteur & manifeste culturel",
-        context: "Articulation lisible entre l'identité centrale de Hervé Nanfang, son manifeste fondateur A Laiz Ô Pays et ses trois signatures (Le Pianobariste, Racines Musicales Academy, Musicien Augmenté).",
+        context: "Articulation lisible entre l'identité centrale de Hervé Nanfang, son manifeste fondateur A Laiz Ô Pays et ses signatures Le Pianobariste, A Laiz Academy et Musicien Augmenté.",
         deliverable: "Plateforme de marque multi-entités, gouvernance éditoriale et charte de positionnement unifiée.",
         to: "/projets",
       },
       {
-        title: "Racines Musicales Academy®",
-        context: "Lancement d'une académie de musique enracinée dans le patrimoine africain et connectée aux pratiques contemporaines.",
+        title: "A Laiz Academy",
+        context: "Académie de musique enracinée dans le patrimoine africain et connectée aux pratiques contemporaines (anciennement Racines Musicales Academy / RMA).",
         deliverable: "Récit de lancement, supports de rentrée, campagnes Vacances Utiles et kit de notoriété locale.",
         to: "/rma",
       },

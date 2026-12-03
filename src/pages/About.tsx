@@ -17,7 +17,7 @@ import {
   Stat,
   Tag,
 } from '../components/ui'
-import { IDENTITY, MASTER_IDENTITY } from '../data/identity'
+import { CANONICAL_IDENTITY, IDENTITY, MASTER_IDENTITY } from '../data/identity'
 import { PILLARS } from '../data/site'
 import { ARTICLE_SUMMARIES } from '../data/article-summaries'
 import { breadcrumbSchema, personSchema } from '../lib/schema'
@@ -150,7 +150,7 @@ export default function About() {
             <div className="mt-8 border border-white/10 p-6">
               <Eyebrow>Signature</Eyebrow>
               <p className="mt-4 font-display text-[1.3rem] text-ivory md:text-2xl">
-                Créer. Transmettre. Augmenter. Développer.
+                {CANONICAL_IDENTITY.signature}
               </p>
               <p className="mt-4 text-sm leading-relaxed text-ivory/55">
                 {MASTER_IDENTITY.identite.rolesLine}

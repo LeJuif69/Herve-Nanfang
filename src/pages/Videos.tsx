@@ -1,6 +1,7 @@
 import { useState, useMemo } from 'react'
 import { Link } from 'react-router-dom'
 import { videos, CONVERSION_CATEGORIES } from '../data/videos'
+import { CANONICAL_IDENTITY } from '../data/identity'
 import type { Video } from '../data/videos'
 import VideoCard from '../components/VideoCard'
 import VideoFilters from '../components/VideoFilters'
@@ -129,7 +130,7 @@ export default function Videos() {
               <span>Besoin d'un format spécifique (Solo, Duo ou Live Band) ?</span>
               <div className="flex flex-wrap gap-4 font-semibold uppercase tracking-wider">
                 <Link to="/musique" className="text-gold hover:underline">
-                  Découvrir le répertoire live (440+ titres) →
+                  Découvrir le répertoire live ({CANONICAL_IDENTITY.counts.repertoire} titres documentés) →
                 </Link>
                 <Link to="/contact" className="text-ivory/80 hover:text-gold hover:underline">
                   Poser une question directe →

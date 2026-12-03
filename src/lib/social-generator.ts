@@ -88,7 +88,7 @@ export const EDITORIAL_SERIES: { id: string; label: string; pillar: EditorialPil
   { id: 'musicien-augmente-ia', label: 'Le Musicien Augmenté™ & Éthique de l’IA', pillar: 'autorite' },
   { id: 'droit-auteur-oapi', label: 'Propriété Intellectuelle, OAPI & Contrats', pillar: 'autorite' },
   { id: 'economie-culturelle', label: 'Entrepreneuriat Culturel & Modèles Africains', pillar: 'autorite' },
-  { id: 'rma-academie', label: 'Racines Musicales Academy® (Transmission)', pillar: 'communaute' },
+  { id: 'rma-academie', label: 'A Laiz Academy (Transmission)', pillar: 'communaute' },
   { id: 'coulisses-trajectoire', label: 'Coulisses de Scène & 19 Ans de Piano-bar', pillar: 'communaute' },
   { id: 'booking-prestige', label: 'Prestations Événements de Prestige (Booking)', pillar: 'conversion' },
   { id: 'conferences-masterclass', label: 'Keynotes & Masterclasses d’Entreprise', pillar: 'conversion' },

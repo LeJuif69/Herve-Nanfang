@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { CANONICAL_IDENTITY } from '../data/identity'
 import portrait from '../assets/portrait.webp'
 import { Eyebrow } from './ui'
 
@@ -54,7 +55,7 @@ export default function AuthorSignature() {
           </div>
 
           <p className="font-serif italic text-gold/90 text-sm">
-            « Créer. Transmettre. Augmenter. Développer. »
+            « {CANONICAL_IDENTITY.signature} »
           </p>
 
           <p className="text-sm leading-relaxed text-ivory/70">

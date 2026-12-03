@@ -321,7 +321,7 @@ const ARTICLE_DATA: Omit<Article, 'relatedSlugs'>[] = [
         paragraphs: [
           'La signature de marque du Musicien Augmenté™ repose sur une architecture cohérente en quatre verbes d’action interdépendants. Retirer un seul de ces piliers, c’est faire s’effondrer l’édifice professionnel de l’artiste moderne :',
           '1. CRÉER : C’est le socle originel et sacré. Rien ne peut exister sans une vision artistique, un propos sensible sur le monde, une voix propre et une maîtrise intime du matériau sonore. Créer, c’est assumer l’étincelle initiale, l’harmonie inattendue, le frottement rythmique qui bouleverse l’auditeur. La machine ne crée pas au sens philosophique : elle recombine des probabilités statistiques issues de corpus passés. Le musicien, lui, exprime une expérience vécue, une mémoire corporelle et une intention spirituelle.',
-          '2. TRANSMETTRE : La création sans transmission est stérile. Ce pilier incarne mon engagement pédagogique à travers la Racines Musicales Academy® et la méthode du Permis de Jouer®. Transmettre, c’est refuser l’opacité technologique. C’est former les jeunes générations aux fondamentaux de l’harmonie, de l’écoute intérieure et de la théorie musicale, tout en leur transmettant les clés de nos traditions orales africaines. Un musicien qui ne sait pas transmettre son savoir est à la merci de la première machine venue.',
+          '2. TRANSMETTRE : La création sans transmission est stérile. Ce pilier incarne mon engagement pédagogique à travers la A Laiz Academy et la méthode du Permis de Jouer™. Transmettre, c’est refuser l’opacité technologique. C’est former les jeunes générations aux fondamentaux de l’harmonie, de l’écoute intérieure et de la théorie musicale, tout en leur transmettant les clés de nos traditions orales africaines. Un musicien qui ne sait pas transmettre son savoir est à la merci de la première machine venue.',
           '3. AUGMENTER : C’est l’intégration lucide et maîtrisée des outils technologiques de pointe. L’intelligence artificielle n’est pas un tuteur devant lequel on s’efface, mais un amplificateur d’efficacité. Augmenter son art, c’est utiliser des modèles spécialisés pour tester des arrangements complexes, transcrire des lignes enregistrées, nettoyer des prises acoustiques difficiles ou analyser la structure modale d’une polyphonie traditionnelle.',
           '4. DÉVELOPPER : C’est la dimension entrepreneuriale, stratégique et économique. L’artiste africain a trop longtemps été réduit à un exécutant précaire dans la chaîne de valeur mondiale. Développer, c’est structurer sa marque personnelle, formaliser ses contrats, protéger sa propriété intellectuelle (auprès du MINAC, de l’OAPI et des sociétés de gestion), monétiser ses compétences de scène, d’enseignement et de production, et bâtir une entreprise culturelle pérenne et respectée.',
         ],
@@ -388,7 +388,7 @@ const ARTICLE_DATA: Omit<Article, 'relatedSlugs'>[] = [
           'Analyse juridique de référence : Hervé Nanfang, [IA et droit d’auteur au Cameroun : guide pour les créateurs](/journal/ia-droits-auteur-musique-africaine) (Loi 2000/011, OAPI, OMPI).',
           'Philosophie de la technique et de l’esprit : Simondon, Gilbert (1958), Du mode d’existence des objets techniques (Aubier) ; Stiegler, Bernard (1994), La Technique et le Temps.',
           'Sémiologie et musicologie : Meeùs, Nicolas, Sémiologie musicale, Sorbonne Université ; Nketia, J.H. Kwabena (1974), The Music of Africa, sur l’organisation polyrythmique et les contextes communautaires de la musique africaine.',
-          'Pédagogie et formation d’excellence : découvrez nos programmes au sein de [A Laiz Academy (ex-RMA)](/rma) et le cursus d’autonomie instrumentale [Le Permis de Jouer®](/pedagogie).',
+          'Pédagogie et formation d’excellence : découvrez nos programmes au sein de [A Laiz Academy (ex-RMA)](/rma) et le cursus d’autonomie instrumentale [Le Permis de Jouer™](/pedagogie).',
         ],
       },
     ],
@@ -958,7 +958,7 @@ const ARTICLE_DATA: Omit<Article, 'relatedSlugs'>[] = [
         paragraphs: [
           'Dans de nombreux instituts et cours traditionnels, l’accès au clavier est conditionné par des mois d’exercices théoriques arides sur feuille blanche : dictées de notes mécaniques, calculs mathématiques de durées et punition systématique de la moindre fausse note. Le résultat est désastreux : plus de 70 % des débutants abandonnent la pratique avant la fin de la deuxième année, dégoûtés d’un instrument qu’ils n’ont presque pas eu le droit de faire résonner.',
           'Cette approche fait fausse route parce qu’elle confond l’outil de notation (la partition) avec la musique vivante (le son, le geste, le plaisir et l’émotion). Un enfant apprend à parler et à écouter des années avant d’apprendre la grammaire et l’orthographe. En musique, l’oreille, le corps et le toucher doivent toujours précéder le symbole écrit.',
-          'C’est pour répondre à cette impasse pédagogique que j’ai conçu, au sein de la Racines Musicales Academy® (RMA), le dispositif Permis de Jouer™.',
+          'C’est pour répondre à cette impasse pédagogique que j’ai conçu, au sein de la A Laiz Academy (RMA), le dispositif Permis de Jouer™.',
         ],
       },
       {
@@ -988,7 +988,7 @@ const ARTICLE_DATA: Omit<Article, 'relatedSlugs'>[] = [
       {
         heading: 'L’autonomie durable : former des musiciens qui ne s’arrêtent jamais',
         paragraphs: [
-          'Le but ultime de la Racines Musicales Academy® et du manuel LES ZIKOS® n’est pas de fabriquer des copistes dépendants d’une méthode à vie. C’est de donner à chaque étudiant les clés méthodologiques et auditives pour qu’il devienne son propre professeur.',
+          'Le but ultime de la A Laiz Academy et du manuel LES ZIKOS™ n’est pas de fabriquer des copistes dépendants d’une méthode à vie. C’est de donner à chaque étudiant les clés méthodologiques et auditives pour qu’il devienne son propre professeur.',
           'Un musicien autonome est capable d’entendre un morceau à la radio, d’en repérer la tonalité, d’en déduire la grille harmonique et de se l’approprier à son piano pour le réinventer à sa façon. C’est là que réside la véritable liberté musicale : quand la rigueur technique se met au service de la joie pure de jouer.',
         ],
       },
@@ -1002,10 +1002,10 @@ const ARTICLE_DATA: Omit<Article, 'relatedSlugs'>[] = [
       {
         heading: 'Sources et références',
         paragraphs: [
-          'Cadre pédagogique officiel : découvrez l’architecture d’enseignement et les paliers d’apprentissage au sein de la [Racines Musicales Academy® (RMA)](/rma).',
+          'Cadre pédagogique officiel : découvrez l’architecture d’enseignement et les paliers d’apprentissage au sein de la [A Laiz Academy (RMA)](/rma).',
           'Pédagogies actives et motricité : Émile Jaques-Dalcroze, Le Rythme, la musique et l’éducation (Foetisch), référence sur l’eurythmie et le rôle central du corps dans la perception du tempo.',
           'Anthropologie du rythme : Simha Arom, Polyphonies et polyrythmies d’Afrique centrale (CNRS Éditions), sur l’acquisition de la pulsation périodique dans les traditions orales africaines.',
-          'Manuel de pratique instrumentale : méthode LES ZIKOS® et livret du Permis de Jouer™ (Hervé Nanfang), déposés pour la formation pianistique moderne en Afrique centrale.',
+          'Manuel de pratique instrumentale : méthode LES ZIKOS™ et livret du Permis de Jouer™ (Hervé Nanfang), déposés pour la formation pianistique moderne en Afrique centrale.',
         ],
       },
     ],
@@ -1429,7 +1429,7 @@ const ARTICLE_DATA: Omit<Article, 'relatedSlugs'>[] = [
         heading: '3. L’illusion de la mesure 4/4 : la pulsation ternaire 12/8 et l’asymétrie',
         paragraphs: [
           'L’erreur la plus fréquente commise par les arrangeurs modernes et les producteurs étrangers consiste à noter ou à programmer le bikutsi dans une mesure standard à 4 temps (4/4) en débit de doubles-croches binaires. Cette transcription est un non-sens auditif qui tue l’essence du groove.',
-          'Le bikutsi repose structurellement sur un cycle ternaire à 12 impulsions de base (12/8 ou 6/8 étendu), organisé selon des divisions asymétriques où la pulsation n’est pas un clic métronomique plat, mais un pendule élastique. Dans mes cours à la [Racines Musicales Academy®](/rma), j’enseigne aux étudiants à repérer la clé rythmique maîtresse (*timeline pattern*) : un schéma asymétrique de 7 frappes sur 12 impulsions (souvent 3 + 3 + 2 + 2 + 2 ou ses permutations), semblable aux formules étudiées par [Simha Arom et J.H. Kwabena Nketia dans la musique africaine](https://www.wipo.int/en/web/traditional-knowledge/traditional-cultural-expressions/index).',
+          'Le bikutsi repose structurellement sur un cycle ternaire à 12 impulsions de base (12/8 ou 6/8 étendu), organisé selon des divisions asymétriques où la pulsation n’est pas un clic métronomique plat, mais un pendule élastique. Dans mes cours au sein d’[A Laiz Academy](/rma), j’enseigne aux étudiants à repérer la clé rythmique maîtresse (*timeline pattern*) : un schéma asymétrique de 7 frappes sur 12 impulsions (souvent 3 + 3 + 2 + 2 + 2 ou ses permutations), semblable aux formules étudiées par [Simha Arom et J.H. Kwabena Nketia dans la musique africaine](https://www.wipo.int/en/web/traditional-knowledge/traditional-cultural-expressions/index).',
           'Dans cette métrique, deux plans temporels coexistent simultanément : le soliste et la danseuse vivent sur une pulsation binaire ressentie intérieurement, tandis que les frappes du balafon et des tambours tricotent une subdivision ternaire rapide. Cette tension perpétuelle entre le binaire et le ternaire engendre ce balancement unique, cette sensation de chute en avant contrôlée qui fait danser sans que l’on sache sur quel temps précis l’accentuation est tombée. Si vous cherchez un « temps fort » rigide sur le premier temps de la mesure, vous avez déjà perdu le bikutsi.',
         ],
       },
@@ -1454,7 +1454,7 @@ const ARTICLE_DATA: Omit<Article, 'relatedSlugs'>[] = [
         paragraphs: [
           'On ne peut pas comprendre le bikutsi en restant assis devant une partition. Chez les peuples Beti, la musique, le verbe et la danse ne sont pas trois disciplines séparées : ils forment une seule et même entité expressive.',
           'Le danseur de bikutsi n’est pas un auditeur passif qui bouge sur la musique ; son corps est le prolongement acoustique de l’orchestre. Les mouvements saccadés des épaules (*ekang*), les tremblements du bassin et les frappes rythmées des pieds sur le sol fournissent aux musiciens des repères visuels essentiels. En concert, l’orchestre accélère ou suspend son intensité en observant la sueur et la transe des danseurs.',
-          'C’est pourquoi, dans la méthode pédagogique [Le Permis de Jouer®](/pedagogie), j’interdis à mes élèves d’apprendre ces rythmes au seul métronome mécanique. L’apprentissage doit passer par la vocalisation des onomatopées traditionnelles (*tcha-tcha-ku-tcha*), le balancement du tronc et la pulsation corporelle. Dès lors que le corps a intégré l’asymétrie ternaire, les doigts sur le clavier ou sur les cordes trouvent naturellement leur place sans effort intellectuel inutile.',
+          'C’est pourquoi, dans la méthode pédagogique [Le Permis de Jouer™](/pedagogie), j’interdis à mes élèves d’apprendre ces rythmes au seul métronome mécanique. L’apprentissage doit passer par la vocalisation des onomatopées traditionnelles (*tcha-tcha-ku-tcha*), le balancement du tronc et la pulsation corporelle. Dès lors que le corps a intégré l’asymétrie ternaire, les doigts sur le clavier ou sur les cordes trouvent naturellement leur place sans effort intellectuel inutile.',
         ],
       },
       {
@@ -1471,7 +1471,7 @@ const ARTICLE_DATA: Omit<Article, 'relatedSlugs'>[] = [
           'La recherche musicologique sur nos répertoires traditionnels fait face à des défis méthodologiques considérables que je ne prétends pas avoir tous surmontés :',
           'Comment formaliser un système de notation musicale moderne qui soit accessible aux conservatoires internationaux sans trahir l’élasticité non mesurée de nos rythmes oraux ? Les portées classiques occidentales forcent l’écriture dans des barres de mesure artificielles qui tronçonnent la pensée musicale bantoue.',
           'Comment préserver la dignité sociale et la juste rémunération des derniers grands maîtres traditionnels du balafon mendzang et du mvet dans nos villages du Centre et du Sud, alors que les productions urbaines leur empruntent leurs motifs sans jamais citer leur nom ni leur reverser de droits d’auteur ?',
-          'Ces interrogations restent au cœur de mes travaux au sein de la [Racines Musicales Academy®](/rma) et nourrissent notre combat quotidien pour la souveraineté culturelle de l’Afrique.',
+          'Ces interrogations restent au cœur de mes travaux au sein d’[A Laiz Academy](/rma) et nourrissent notre combat quotidien pour la souveraineté culturelle de l’Afrique.',
         ],
       },
       {
@@ -1481,7 +1481,7 @@ const ARTICLE_DATA: Omit<Article, 'relatedSlugs'>[] = [
           'Cadre juridique international : Organisation Mondiale de la Propriété Intellectuelle (OMPI), [Protection des expressions culturelles traditionnelles et savoirs autochtones](https://www.wipo.int/en/web/traditional-knowledge/traditional-cultural-expressions/index).',
           'Ouvrages de référence en ethnomusicologie : Arom, Simha (1985), Polyphonies et polyrythmies instrumentales d’Afrique centrale (SELAF/CNRS) ; Nketia, J.H. Kwabena (1974), The Music of Africa ; Kubik, Gerhard (1994), Theory of African Music.',
           'Discographie historique et transmission : enregistrements fondateurs de Messi Martin, Les Têtes Brûlées (album Hot Heads), Zanzibar, Anne-Marie Nzié, et les archives de la Cameroon Music Corporation.',
-          'Poursuivre la pratique : découvrez nos cursus pratiques d’harmonisation et d’accompagnement au clavier au sein de la méthode [Le Permis de Jouer®](/pedagogie) et notre manifeste du [Musicien Augmenté™](/ia-technologie#musicien-augmente).',
+          'Poursuivre la pratique : découvrez nos cursus pratiques d’harmonisation et d’accompagnement au clavier au sein de la méthode [Le Permis de Jouer™](/pedagogie) et notre manifeste du [Musicien Augmenté™](/ia-technologie#musicien-augmente).',
         ],
       },
     ],
@@ -1528,7 +1528,7 @@ const ARTICLE_DATA: Omit<Article, 'relatedSlugs'>[] = [
         heading: '1. L’archive vivante contre la tentation de la muséification',
         paragraphs: [
           'Enregistrer une tradition musicale orale en Afrique n’est pas un acte technique neutre. C’est une intervention directe dans l’écologie sociale d’une communauté. Trop souvent au cours du siècle dernier, des collectes ethnomusicologiques ont été menées comme des expéditions d’extraction coloniale : des chercheurs arrivaient avec du matériel lourd, enregistraient des chants sacrés ou des épopées rituelles déconnectés de leur contexte, puis repartaient déposer ces bandes magnétiques dans des phonothèques climatisées d’universités occidentales, sans que les dépositaires de ces savoirs n’aient plus jamais accès à leurs propres voix.',
-          'À la [Racines Musicales Academy®](/rma), nous défendons une posture diamétralement opposée : celle de l’archive vivante. Une tradition orale ne doit pas être muséifiée comme un objet archéologique inerte sous cloche de verre. Elle est une parole agissante, un réservoir d’intelligence sensible qui évolue avec les générations et qui doit continuer à irriguer la création contemporaine.',
+          'Au sein d’[A Laiz Academy](/rma), nous défendons une posture diamétralement opposée : celle de l’archive vivante. Une tradition orale ne doit pas être muséifiée comme un objet archéologique inerte sous cloche de verre. Elle est une parole agissante, un réservoir d’intelligence sensible qui évolue avec les générations et qui doit continuer à irriguer la création contemporaine.',
           'La mission du chercheur ou du preneur de son africain moderne n’est pas de capturer un « vestige du passé » ; elle est de créer un pont documentaire rigoureux pour que les répertoires oraux traversent le siècle numérique sans perdre leur âme, leur fonction sociale ni leur titularité juridique.',
         ],
       },
@@ -1601,7 +1601,7 @@ const ARTICLE_DATA: Omit<Article, 'relatedSlugs'>[] = [
           'Cadre juridique camerounais : Ministère des Arts et de la Culture (MINAC), [Loi n° 2000/011 relative au droit d’auteur et aux droits voisins au Cameroun](https://www.minac.gov.cm/fr/documentation/textes-et-lois/droit-dauteur-et-droits-voisins).',
           'Protection des savoirs ancestraux : Organisation Mondiale de la Propriété Intellectuelle (OMPI), [Guide pratique pour la documentation et la protection des savoirs traditionnels](https://www.wipo.int/en/web/traditional-knowledge/traditional-cultural-expressions/index).',
           'Méthodologie ethnomusicologique : Rouget, Gilbert (1980), La Musique et la Transe (Gallimard) ; Arom, Simha (1985), Précis de méthodologie de recherche sur les musiques traditionnelles orales.',
-          'Engagement de terrain : découvrez nos travaux de recherche et d’enseignement patrimonial au sein de la [Racines Musicales Academy®](/rma) et le cursus d’apprentissage au clavier [Le Permis de Jouer®](/pedagogie).',
+          'Engagement de terrain : découvrez nos travaux de recherche et d’enseignement patrimonial au sein de la [A Laiz Academy](/rma) et le cursus d’apprentissage au clavier [Le Permis de Jouer™](/pedagogie).',
         ],
       },
     ],
@@ -1625,7 +1625,7 @@ const ARTICLE_DATA: Omit<Article, 'relatedSlugs'>[] = [
     num: "15",
     category: "Pédagogie & Formation",
     title: "Apprendre à accompagner une chanson au clavier : de l’écoute aux premiers accords",
-    excerpt: "Comment libérer l’apprenti pianiste de la peur de la fausse note grâce à l’analyse aurale, au chiffrage américain vivant et à la méthode du Permis de Jouer™ développée à la Racines Musicales Academy®.",
+    excerpt: "Comment libérer l’apprenti pianiste de la peur de la fausse note grâce à l’analyse aurale, au chiffrage américain vivant et à la méthode du Permis de Jouer™ développée au sein d’A Laiz Academy.",
     readingTime: "15 min",
     status: 'Publié',
     audience: "Pianistes amateurs, instrumentistes débutants, chanteurs et enseignants",
@@ -1661,7 +1661,7 @@ const ARTICLE_DATA: Omit<Article, 'relatedSlugs'>[] = [
       {
             "heading": "3. L’explication harmonique : la musique comme géométrie physique",
             "paragraphs": [
-                  "Dans la méthode que nous enseignons à la [Racines Musicales Academy®](/rma), l’harmonie n’est pas une énigme théorique, c’est une relation physique et acoustique inspirée de l’écoute réduite théorisée à l’[IRCAM](https://www.ircam.fr) :",
+                  "Dans la méthode que nous enseignons au sein d’[A Laiz Academy](/rma), l’harmonie n’est pas une énigme théorique, c’est une relation physique et acoustique inspirée de l’écoute réduite théorisée à l’[IRCAM](https://www.ircam.fr) :",
                   "La fondamentale donne l’ancrage : Tout accord repose sur une note racine qui dicte le centre de gravité. Si la basse monte d’une quarte ou descend d’une quinte, le cerveau perçoit un mouvement de tension ou de repos.",
                   "La tierce définit la lumière : L’oreille n’a besoin que d’une seule note pour savoir si l’accord est majeur (ouvert, lumineux) ou mineur (introspectif, sombre).",
                   "Le « saut de grenouille » vs le Voice Leading : Le défaut majeur du débutant autodidacte est de déplacer tout son avant-bras pour jouer chaque accord dans sa position fondamentale. Cette gymnastique casse le tempo et produit un son heurté."
@@ -1760,7 +1760,7 @@ const ARTICLE_DATA: Omit<Article, 'relatedSlugs'>[] = [
             "heading": "5. La transmission : former des créateurs libres",
             "paragraphs": [
                   "Enseigner la musique ne consiste pas à fabriquer des clones d’un maître ou des exécutants mécaniques.",
-                  "C’est donner à chaque élève les clés de son émancipation : la rigueur de l’harmonie universelle alliée à la vitalité des racines de notre terre. Pour découvrir notre pédagogie complète, explorez le [programme A Laiz Academy](/rma) et le manuel pédagogique [LES ZIKOS®](/pedagogie#publications)."
+                  "C’est donner à chaque élève les clés de son émancipation : la rigueur de l’harmonie universelle alliée à la vitalité des racines de notre terre. Pour découvrir notre pédagogie complète, explorez le [programme A Laiz Academy](/rma) et le manuel pédagogique [LES ZIKOS™](/pedagogie#publications)."
             ]
       }
 ],
@@ -1938,7 +1938,7 @@ const ARTICLE_DATA: Omit<Article, 'relatedSlugs'>[] = [
       {
             "heading": "7. Sources et références",
             "paragraphs": [
-                  "- **Moore, Gerald** (1943). *The Unashamed Accompanist*. London: Ascherberg, Hopwood & Crew. Le grand traité historique sur l'art de l'accompagnateur au piano.\n- **Miller, Richard** (1996). *The Structure of Singing: System and Art in Vocal Technique*. Schirmer Books. Physiologie de la tessiture, du souffle et de l'acoustique vocale.\n- **Nanfang, Hervé & Flavie** (2018-2026). *Archives d'arrangements et enregistrements du Duo*. Yaoundé: Studio Alaiz Music.\n- **Evans, Bill & Bennett, Tony** (1975). *The Tony Bennett / Bill Evans Album*. Fantasy Records. Référence absolue du dialogue piano-voix dans l'histoire de la musique enregistrée."
+                  "- **Moore, Gerald** (1943). *The Unashamed Accompanist*. London: Ascherberg, Hopwood & Crew. Le grand traité historique sur l'art de l'accompagnateur au piano.\n- **Miller, Richard** (1996). *The Structure of Singing: System and Art in Vocal Technique*. Schirmer Books. Physiologie de la tessiture, du souffle et de l'acoustique vocale.\n- **Nanfang, Hervé & Flavie** (2018-2026). *Archives d'arrangements et enregistrements du Duo*. Yaoundé : studio de production musicale.\n- **Evans, Bill & Bennett, Tony** (1975). *The Tony Bennett / Bill Evans Album*. Fantasy Records. Référence absolue du dialogue piano-voix dans l'histoire de la musique enregistrée."
             ]
       }
 ],
@@ -2054,7 +2054,7 @@ const ARTICLE_DATA: Omit<Article, 'relatedSlugs'>[] = [
       {
             "heading": "1. La scène immersive : le paradoxe du matériel haut de gamme",
             "paragraphs": [
-                  "Note éditoriale : Cette analyse s’appuie sur plusieurs années d’expérience en ingénierie sonore au sein du [studio Alaiz Music](/services#production) et en ateliers de formation à la [Racines Musicales Academy®](/rma) à Yaoundé. Les situations décrites condensent les écueils récurrents rencontrés lors de l’aménagement d’espaces de création avec des moyens maîtrisés.",
+                  "Note éditoriale : Cette analyse s’appuie sur plusieurs années d’expérience en ingénierie sonore au sein du [studio de production musicale](/services#production) et en ateliers de formation au sein d’[A Laiz Academy](/rma) à Yaoundé. Les situations décrites condensent les écueils récurrents rencontrés lors de l’aménagement d’espaces de création avec des moyens maîtrisés.",
                   "C’est un scénario récurrent : un jeune producteur talentueux investit l’intégralité de son budget dans un microphone statique réputé à large membrane et des moniteurs de studio de référence. Il installe son matériel dans une pièce disponible de son domicile — souvent une pièce rectangulaire de 10 à 14 m², carrelée au sol, aux parois en maçonnerie lisse et dotée d’une baie vitrée.",
                   "Dès les premières prises de voix et les premiers mixages, la déception apparaît : les voix manquent de présence directe, une dureté désagréable persiste dans le haut-médium, et les lignes de basse sont instables — certaines notes disparaissent complètement tandis que d’autres résonnent de façon assourdissante. La première tentation est d’incriminer le microphone, de changer de carte son ou d’acheter des plugins de traitement vocal sophistiqués."
             ]
@@ -2190,7 +2190,7 @@ const ARTICLE_DATA: Omit<Article, 'relatedSlugs'>[] = [
     num: "22",
     category: "Marque & Stratégie",
     title: "Construire une identité musicale singulière à l’ère des plateformes de streaming",
-    excerpt: "Devenir son propre média : analyse stratégique de l’univers créatif A Laiz Ô Pays, de l’importance du site web propriétaire, des relations directes avec son public et de la signature « Créer · Transmettre · Augmenter · Développer ».",
+    excerpt: "Devenir son propre média : analyse stratégique de l’univers créatif A Laiz Ô Pays, de l’importance du site web propriétaire, des relations directes avec son public et de la signature actualisée « Créer · Comprendre · Transmettre · Innover » (2026).",
     readingTime: "15 min",
     status: 'Publié',
     audience: "Artistes indépendants, créateurs de contenu, labels et directeurs artistiques",
@@ -2238,7 +2238,8 @@ const ARTICLE_DATA: Omit<Article, 'relatedSlugs'>[] = [
                   "1. Un site web propriétaire comme ambassade permanente : Votre plateforme officielle est le seul lieu où aucun algorithme ne filtre votre propos, où aucune publicité concurrente ne distrait l’auditeur et où vous maîtrisez l’intégralité du récit esthétique.",
                   "2. Le Journal d’autorité intellectuelle : En publiant des articles de fond sur la musicologie, l’acoustique, la pédagogie et l’éthique technologique, l’artiste démontre son expertise bien au-delà d’un extrait éphémère. Vous attirez des partenaires institutionnels, des programmateurs exigeants et des commanditaires de haut niveau.",
                   "3. La boussole des 4 verbes d’action : Figer un positionnement clair que le public peut identifier instantanément : Créer · Transmettre · Augmenter · Développer.",
-                  "4. La diversification des flux de revenus : Ne pas dépendre d’une source unique. Articuler son activité entre le spectacle vivant ([Le Pianobariste](/services#pianobariste)), la formation musicale ([Racines Musicales Academy®](/rma)), la production de studio et le conseil."
+                  "Signature actuelle (2026) : Créer · Comprendre · Transmettre · Innover.",
+                  "4. La diversification des flux de revenus : Ne pas dépendre d’une source unique. Articuler son activité entre le spectacle vivant ([Le Pianobariste](/services#pianobariste)), la formation musicale ([A Laiz Academy](/rma)), la production de studio et le conseil."
             ]
       },
       {
@@ -2285,7 +2286,7 @@ const ARTICLE_DATA: Omit<Article, 'relatedSlugs'>[] = [
       {
             "heading": "1. La scène immersive : « Mets-nous une musique africaine qui bouge ! »",
             "paragraphs": [
-                  "Note éditoriale : Cette analyse s’appuie sur mes travaux de recherche en Master II à l’Université de Yaoundé I (consacrés à l’analyse de bandes originales et à l’intermédialité), ainsi que sur mes cours de composition pour l’écran dispensés à l’Institut des Beaux-Arts de Nkongsamba et à l’[ESAS de Lomé](https://esas-togo.com).",
+                  "Note éditoriale : Cette analyse s’appuie sur le Master II en Musicologie appliquée aux médias obtenu en 2017 à l’INMAAC — Université d’Abomey-Calavi, ainsi que sur les cours de composition pour l’écran dispensés à l’Institut des Beaux-Arts de Nkongsamba et à l’[ESAS de Lomé](https://esas-togo.com).",
                   "Dans une salle de montage exiguë à Yaoundé, la monteuse et le réalisateur me font visionner le premier bout à bout d’un long-métrage indépendant. La scène est dramatique : la nuit tombe sur une cour familiale, deux frères s’observent en silence après une révélation déchirante, la tension est palpable.",
                   "Pourtant, sur la piste témoin du logiciel de montage, résonne une nappe frénétique de djembés rapides et de percussions agitées, téléchargée à la hâte sur une banque de sons en ligne. Le réalisateur se tourne vers moi, enthousiaste : « Hervé, ici il nous faut quelque chose de puissant, une musique africaine traditionnelle qui bouge pour dynamiser la séquence ! »",
                   "Cette demande illustre le plus grand malentendu de la musique à l’image en Afrique : croire que le rôle d’une bande originale est de décorer l’écran ou de meubler le silence à coup d’exotisme rythmique."
@@ -2310,7 +2311,7 @@ const ARTICLE_DATA: Omit<Article, 'relatedSlugs'>[] = [
       {
             "heading": "4. La décision professionnelle : le protocole de composition à l’image",
             "paragraphs": [
-                  "Pour concevoir une partition qui serve l’œuvre sans la dénaturer, nous appliquons un protocole rigoureux en 4 étapes au sein d’[Alaiz Music](/services#production) :",
+                  "Pour concevoir une partition qui serve l’œuvre sans la dénaturer, nous appliquons un protocole rigoureux en 4 étapes au sein des services de [production musicale](/services#production) :",
                   "1. Écouter d’abord le film sans musique : Faire une session complète en ne laissant ouverts que les dialogues et le sound design brut (le vent dans les toitures en tôle, les bruits de pas sur la terre rouge, les moteurs lointains). Si le silence et les bruits réels suffisent à faire monter l’émotion, la musique doit s’effacer.",
                   "2. Définir la fenêtre d’entrée chirurgicale : La musique ne doit pas couler d’un bout à l’autre de la scène. Elle doit entrer à la seconde précise où le dialogue ne suffit plus, sur un regard ou une respiration, et disparaître avant la résolution dramatique pour laisser le choc frapper à nu.",
                   "3. Le mariage hybride des matières sonores : Faire dialoguer un balafon traditionnel — joué avec des mailloches douces et dépouillé de son échelle pentatonique convenue — avec des textures synthétiques modulaires ou un violoncelle acoustique frotté près du chevalet (sul ponticello). On arrache ainsi l’instrument traditionnel au cliché folklorique pour le hisser au rang de matière cinématographique universelle.",
@@ -2396,7 +2397,7 @@ const ARTICLE_DATA: Omit<Article, 'relatedSlugs'>[] = [
             "paragraphs": [
                   "La question la plus alarmante pour l'Afrique concerne l'entraînement sans droit des modèles d'IA sur nos patrimoines sonores traditionnels. Des firmes internationales capturent ou numérisent des chants rituels bamiléké, des polyphonies pygmées ou des rythmiques bikutsi traditionnelles — souvent documentées par des missions ethnographiques du siècle dernier —, et les injectent dans leurs serveurs pour enrichir leurs bases de données sans jamais demander l'autorisation des communautés sources ni reverser le moindre franc aux ayants droit.",
                   "C'est une nouvelle forme d'extraction culturelle coloniale : transformer la mémoire vivante d'un peuple en matières premières gratuites pour alimenter le capital algorithmique de multinationales de la Silicon Valley.",
-                  "Face à ce péril :\n- Nous exigeons avec force l'application stricte des mécanismes de protection des **expressions culturelles traditionnelles (ECT)** reconnus par l'[OMPI](https://www.wipo.int/tk/fr/).\n- La Loi camerounaise 2000/011 prévoit explicitement dans ses articles relatifs au patrimoine culturel que l'exploitation commerciale de pièces du folklore national est soumise à une redevance obligatoire au bénéfice du fonds de soutien aux artistes et du patrimoine national.\n- Les créateurs africains doivent structurer des archives sonores locales indépendantes ([Racines Musicales Academy®](/rma)) pour faire valoir nos droits d'antériorité et empêcher l'appropriation illégitime de nos rythmes sacrés."
+                  "Face à ce péril :\n- Nous exigeons avec force l'application stricte des mécanismes de protection des **expressions culturelles traditionnelles (ECT)** reconnus par l'[OMPI](https://www.wipo.int/tk/fr/).\n- La Loi camerounaise 2000/011 prévoit explicitement dans ses articles relatifs au patrimoine culturel que l'exploitation commerciale de pièces du folklore national est soumise à une redevance obligatoire au bénéfice du fonds de soutien aux artistes et du patrimoine national.\n- Les créateurs africains doivent structurer des archives sonores locales indépendantes ([A Laiz Academy](/rma)) pour faire valoir nos droits d'antériorité et empêcher l'appropriation illégitime de nos rythmes sacrés."
             ]
       },
       {
@@ -2448,7 +2449,7 @@ const ARTICLE_DATA: Omit<Article, 'relatedSlugs'>[] = [
       '2. De la forêt du Centre au Mvet : l’assise 6/8 et 12/8 du Bikutsi au clavier',
       '3. Le Tswefap : langue, oralité et enjeux de l’écriture',
       '4. La question harmonique : pourquoi les voicings en quartes respectent les langues tonales',
-      '5. L’approche pédagogique à la Racines Musicales Academy® et les paliers du Permis de Jouer™',
+      '5. L’approche pédagogique au sein d’A Laiz Academy et les paliers du Permis de Jouer™',
       '6. Ce que je n’ai pas encore résolu',
       'Sources et références',
     ],
@@ -2466,7 +2467,7 @@ const ARTICLE_DATA: Omit<Article, 'relatedSlugs'>[] = [
         paragraphs: [
           'Le Bikutsi, issu de la tradition ancestrale des peuples Beti-Fang du Centre et du Sud du Cameroun, repose sur une pulsation fondamentale ternaire (habituellement notée en 12/8 ou en 6/8 rapide). Son organologie traditionnelle s’articule autour du balafon *Mendzan* (souvent monté avec des calebasses résonatrices munies de mirlitons créant un grésillement caractéristique), du tambour de bois à fente (*Nkul*), du tambour à peau (*Mbe*) et du battement de bouteille ou de cloche.',
           'Pour un pianiste, le premier défi est d’abandonner l’accentuation métronomique classique sur les temps forts (1 et 3). Dans le Bikutsi, l’énergie cinétique est propulsée par le contretemps et l’anticipation. La main gauche doit assumer le rôle du balafon basse (*Omvok*) et du tambour-maître. Elle construit un ostinato syncopé qui rebondit sur la dernière croche de chaque temps ternaire, créant cette sensation irrésistible de bascule en avant.',
-          'Lors d’une session de direction artistique au studio [Alaiz Music](/services#production) à Yaoundé, j’ai vu un jeune claviériste talentueux s’épuiser à jouer des accords de main gauche trop denses et soutenus par la pédale forte. Le son devenait boueux et le batteur perdait ses repères. Je lui ai demandé de retirer complètement le pied de la pédale de sustain et d’adopter une frappe sèche, presque staccatissimo, en utilisant la pulpe des doigts comme des mailloches de balafon. En allégeant l’harmonie pour ne conserver que des octaves et des quintes brèves et incisives, la pulsation a retrouvé instantanément sa clarté originelle et son tranchant organique.',
+          'Lors d’une session de direction artistique au studio de production musicale à Yaoundé, j’ai vu un jeune claviériste talentueux s’épuiser à jouer des accords de main gauche trop denses et soutenus par la pédale forte. Le son devenait boueux et le batteur perdait ses repères. Je lui ai demandé de retirer complètement le pied de la pédale de sustain et d’adopter une frappe sèche, presque staccatissimo, en utilisant la pulpe des doigts comme des mailloches de balafon. En allégeant l’harmonie pour ne conserver que des octaves et des quintes brèves et incisives, la pulsation a retrouvé instantanément sa clarté originelle et son tranchant organique.',
         ],
       },
       {
@@ -2488,7 +2489,7 @@ const ARTICLE_DATA: Omit<Article, 'relatedSlugs'>[] = [
       {
         heading: '5. L’approche pédagogique à A Laiz Academy et les paliers du Permis de Jouer™',
         paragraphs: [
-          'Transmettre cette science du rythme au piano n’est pas une affaire d’improvisation hasardeuse : cela exige une progression didactique rigoureusement balisée. À [A Laiz Academy (anciennement Racines Musicales Academy)](/rma) de Yaoundé et dans nos programmes d’accompagnement pour la diaspora, nous avons intégré l’apprentissage des polyrythmies camerounaises au cœur de notre méthode certifiante [Le Permis de Jouer™](/pedagogie#permis-de-jouer).',
+          'Transmettre cette science du rythme au piano n’est pas une affaire d’improvisation hasardeuse : cela exige une progression didactique rigoureusement balisée. Au sein d’[A Laiz Academy](/rma) à Yaoundé et dans nos programmes d’accompagnement pour la diaspora, nous avons intégré l’apprentissage des polyrythmies camerounaises au cœur de notre méthode certifiante [Le Permis de Jouer™](/pedagogie#permis-de-jouer).',
           'Notre cursus se déploie en quatre étapes incontournables :',
           '1. **Le Permis d’Écoute et de Frappe Corporelle (N1)** : Aucun étudiant ne touche au clavier avant de savoir incarner la pulsation dans son propre corps. On frappe le temps ternaire avec les pieds tout en chantant le motif asymétrique de la cloche avec des onomatopées traditionnelles.',
           '2. **L’Isolation de l’Ostinato (N2)** : Travail exclusif de la main gauche au piano. Acquisition de l’endurance musculaire sur des boucles rythmiques de Bikutsi et de Makossa répétées pendant cinq minutes sans fluctuation de tempo.',
@@ -2546,7 +2547,7 @@ const ARTICLE_DATA: Omit<Article, 'relatedSlugs'>[] = [
       '2. Le piège du cachet précaire : sortir de la négociation informelle au comptoir',
       '3. Pilier 1 — L’événementiel de prestige : passer du musicien d’ambiance au créateur d’atmosphère (Le Pianobariste™)',
       '4. Pilier 2 — La pédagogie structurée : transformer sa virtuosité en revenu prévisible (A Laiz Academy & Permis de Jouer™)',
-      '5. Pilier 3 — La production et l’ingénierie sonore : monétiser son outil de travail (Alaiz Music)',
+      '5. Pilier 3 — La production et l’ingénierie sonore : monétiser son outil de travail (production musicale)',
       '6. Pilier 4 — L’expertise, le conseil et le cadre du Musicien Augmenté™',
       '7. Tableau comparatif : Modèle dépendant en crise vs Modèle hybride souverain',
       '8. Ce que je n’ai pas encore résolu',
@@ -2590,9 +2591,9 @@ const ARTICLE_DATA: Omit<Article, 'relatedSlugs'>[] = [
         ],
       },
       {
-        heading: '5. Pilier 3 — La production et l’ingénierie sonore : monétiser son outil de travail (Alaiz Music)',
+        heading: '5. Pilier 3 — La production et l’ingénierie sonore : monétiser son outil de travail (production musicale)',
         paragraphs: [
-          'Le troisième pilier s’appuie sur la maîtrise de la chaîne de production sonore. Dans ma trajectoire, la mise en place de la cellule studio [Alaiz Music](/services#production) a marqué un tournant décisif. Louer des heures de studio extérieur pour ses propres compositions représente une hémorragie financière constante. En investissant dans sa propre chaîne de captation, de mixage hybride et de traitement acoustique, le musicien réalise une double opération économique :',
+          'Le troisième pilier s’appuie sur la maîtrise de la chaîne de production sonore. Dans ma trajectoire, la mise en place de ma cellule de production sonore a marqué un tournant décisif. Louer des heures de studio extérieur pour ses propres compositions représente une hémorragie financière constante. En investissant dans sa propre chaîne de captation, de mixage hybride et de traitement acoustique, le musicien réalise une double opération économique :',
           '1. Il annule ses propres coûts d’enregistrement et conserve une liberté totale d’expérimentation.',
           '2. Il commercialise ses compétences techniques auprès d’entreprises et d’institutions : conception d’identités sonores de marque (jingles, spots publicitaires institutionnels), composition de bandes originales pour le cinéma africain ([Musique à l’image](/services#production)), et services de mixage/mastering à distance pour les artistes de la diaspora.',
           'Ce flux de revenus B2B (*Business to Business*) est déconnecté de la présence physique de l’artiste sur scène : il permet de générer des honoraires confortables depuis son propre laboratoire de création.',
@@ -2631,8 +2632,8 @@ const ARTICLE_DATA: Omit<Article, 'relatedSlugs'>[] = [
           'Cadre institutionnel et réalités juridiques : Ministère des Arts et de la Culture du Cameroun (MINAC), [Loi n° 2000/011 du 19 décembre 2000 relative au droit d’auteur et aux droits voisins](https://www.minac.gov.cm/fr/documentation/textes-et-lois/droit-dauteur-et-droits-voisins).',
           'Organisation internationale : [Organisation Africaine de la Propriété Intellectuelle (OAPI)](https://oapi.int/), Accord de Bangui révisé, Annexe VII sur la propriété littéraire et artistique.',
           'Prestations scéniques d’atmosphère : découvrez notre cahier des charges et nos formules sur [Le Pianobariste™](/services#pianobariste).',
-          'Pédagogie et formation d’excellence : programme et inscriptions à [A Laiz Academy](/rma) et cursus [Le Permis de Jouer™](/pedagogie#permis-de-jouer).',
-          'Ingénierie sonore et partenariats créatifs : nos solutions d’enregistrement et de composition pour l’image sur [Alaiz Music](/services#production) et [Services aux entreprises](/services).',
+          'Pédagogie et formation d’excellence : programme et inscriptions au sein d’[A Laiz Academy](/rma) et cursus [Le Permis de Jouer™](/pedagogie#permis-de-jouer).',
+          'Ingénierie sonore et partenariats créatifs : nos solutions d’enregistrement et de composition pour l’image sur les services de [production musicale](/services#production) et [Services aux entreprises](/services).',
         ],
       },
     ],
@@ -2754,7 +2755,7 @@ const ARTICLE_DATA: Omit<Article, 'relatedSlugs'>[] = [
           'Generative AI is expanding the possibilities of music composition, production, sound design, and audio processing. Yet the quality of a result cannot always be established through a single numerical metric or an unstructured impression.',
           'Musicologists contribute knowledge of musical structure, instruments, performance practices, and cultural context. Sound engineers contribute expertise in signal behavior, recording, mixing, and technical quality control. Computational measurements provide additional evidence, while structured human judgments help interpret results in relation to the actual task.',
           'When these elements are combined within a transparent and reproducible evaluation process, human-in-the-loop methods make model assessments more reliable, expressive, and culturally grounded.',
-          'Deepen the methodology through our manifesto on the [Musicien Augmenté™](/ia-technologie#musicien-augmente), our pedagogical framework at [Racines Musicales Academy®](/pedagogie#permis-de-jouer), and our research on [African music and copyright in the age of AI](/journal/ia-droits-auteur-musique-africaine).',
+          'Deepen the methodology through our manifesto on the [Musicien Augmenté™](/ia-technologie#musicien-augmente), our pedagogical framework at [A Laiz Academy](/pedagogie#permis-de-jouer), and our research on [African music and copyright in the age of AI](/journal/ia-droits-auteur-musique-africaine).',
         ],
       },
       {
@@ -3357,7 +3358,7 @@ export const ARTICLE_CHAIN = [
   {
     num: '3',
     label: 'Les autres piliers',
-    detail: 'Douze articles pour approfondir',
+    detail: 'Les articles pour approfondir',
     to: '/journal',
   },
   {

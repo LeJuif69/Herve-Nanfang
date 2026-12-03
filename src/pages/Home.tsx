@@ -20,7 +20,7 @@ import {
   Tag,
 } from '../components/ui'
 import { CONFERENCES } from '../data/conferences'
-import { IDENTITY, MASTER_IDENTITY } from '../data/identity'
+import { CANONICAL_IDENTITY, IDENTITY, MASTER_IDENTITY } from '../data/identity'
 import { SITE } from '../data/site'
 import { TESTIMONIALS } from '../data/testimonials'
 import { trackContactMethodClick, trackCtaClick } from '../lib/ad-pixels'
@@ -88,15 +88,15 @@ const HOME_FEATURED_ARTICLES: HomeArticleSummary[] = [
   },
 ]
 
-const THREE_UNIVERSES = [
+const FOUR_POLES = [
   {
     num: '01',
     verb: 'CRÉER',
-    brand: 'Le Pianobariste™',
+    brand: CANONICAL_IDENTITY.marks.pianist,
     subtitle: 'Scène live, piano-bar, galas & production sonore',
     description:
       'Prestations live sur mesure depuis 2007 (Solo, Duo piano-voix ou Live Band) pour hôtels de prestige, réceptions diplomatiques et événements privés, prolongées par la composition et l’ingénierie du son.',
-    proof: '+440 titres · Hilton, Mont Fébé, Djeuga Palace, Akwa Palace',
+    proof: `${CANONICAL_IDENTITY.counts.repertoire} titres documentés · Hilton, Mont Fébé, Djeuga Palace, Akwa Palace`,
     exploreTo: '#le-pianobariste',
     explorePage: '/musique',
     exploreLabel: 'Explorer l’univers musical',
@@ -106,12 +106,27 @@ const THREE_UNIVERSES = [
   },
   {
     num: '02',
-    verb: 'TRANSMETTRE',
-    brand: 'A Laiz Academy',
-    subtitle: 'Pédagogie structurée, Permis de Jouer™ & LES ZIKOS®',
+    verb: 'COMPRENDRE',
+    brand: CANONICAL_IDENTITY.marks.musicologist,
+    subtitle: 'Musicologie · Recherche · Patrimoine',
     description:
-      'Académie musicale et technologique fondée sur le référentiel Permis de Jouer™ (N1–N4), le manuel LES ZIKOS® (68 p.) et l’enseignement supérieur en musique et son.',
-    proof: 'Cursus N1–N4 · ESAS Lomé, ISMA Bénin, IBA, IFCPA/CRTV',
+      'Recherche musicologique, documentation des patrimoines et analyse des musiques dans leurs contextes.',
+    proof: 'Master II (2017) · INMAAC — Université d’Abomey-Calavi',
+    exploreTo: '/culture-recherche',
+    explorePage: '/culture-recherche',
+    exploreLabel: 'Explorer les recherches',
+    ctaLabel: 'Consulter les travaux',
+    ctaTo: '/culture-recherche',
+    ctaTrack: 'universe_musicology',
+  },
+  {
+    num: '03',
+    verb: 'TRANSMETTRE',
+    brand: CANONICAL_IDENTITY.marks.academy,
+    subtitle: 'Pédagogie · Formation · Méthodes',
+    description:
+      `Parcours structurés, ${CANONICAL_IDENTITY.marks.method} (N1–N4), ${CANONICAL_IDENTITY.marks.publication} et formation musicale au sein de A Laiz Academy.`,
+    proof: '6 disciplines · ESAS Lomé, ISMA Bénin, IBA, IFCPA/CRTV',
     exploreTo: '#a-laiz-academy',
     explorePage: '/pedagogie',
     exploreLabel: 'Découvrir la pédagogie',
@@ -120,13 +135,13 @@ const THREE_UNIVERSES = [
     ctaTrack: 'universe_formation',
   },
   {
-    num: '03',
-    verb: 'AUGMENTER',
-    brand: 'Musicien Augmenté™',
+    num: '04',
+    verb: 'INNOVER',
+    brand: CANONICAL_IDENTITY.marks.augmented,
     subtitle: 'IA musicale, conférences & accompagnement stratégique',
     description:
       'Méthode d’hybridation entre exigence musicale, outils d’IA, MAO et positionnement culturel pour artistes, enseignants, studios et institutions.',
-    proof: '6 conférences · Master II Musicologie · Accompagnement pro',
+    proof: `${CANONICAL_IDENTITY.counts.conferences} conférences · IA, MAO & accompagnement professionnel`,
     exploreTo: '#musicien-augmente',
     explorePage: '/ia-technologie',
     exploreLabel: 'Comprendre Musicien Augmenté™',
@@ -138,19 +153,19 @@ const THREE_UNIVERSES = [
 
 const PIANOBAR_FORMATS = [
   {
-    name: 'Formule Solo Prestige',
+    name: CANONICAL_IDENTITY.liveFormats.solo,
     tag: 'Piano & Ambiance Feutrée',
     desc: 'Hôtels 5 étoiles, dîners diplomatiques et lounges exigeant élégance et discrétion acoustique.',
     to: '/reservation?type=booking&formula=lounge',
   },
   {
-    name: 'Formule Duo Signature',
+    name: CANONICAL_IDENTITY.liveFormats.duo,
     tag: 'Piano & Voix — Hervé & Flavie',
     desc: 'Cocktails de gala, mariages et soirées d’exception portés par le dialogue piano-voix.',
     to: '/reservation?type=booking&formula=prestige',
   },
   {
-    name: 'Formule Formation Élargie',
+    name: CANONICAL_IDENTITY.liveFormats.ensemble,
     tag: 'Live Band — Trio / Quartet',
     desc: 'Festivals, clôtures institutionnelles et soirées corporate avec section rythmique complète.',
     to: '/reservation?type=booking&formula=liveband',
@@ -160,21 +175,21 @@ const PIANOBAR_FORMATS = [
 const ACADEMY_TRACKS = [
   {
     level: 'N1 → N4',
-    title: 'Le Permis de Jouer™',
+    title: CANONICAL_IDENTITY.marks.method,
     text: 'Progression en 4 paliers centrée sur l’écoute, les grilles harmoniques et l’autonomie scénique.',
     link: '/pedagogie#permis-de-jouer',
     linkLabel: 'Voir le référentiel',
   },
   {
-    level: '6 disciplines',
-    title: 'A Laiz Academy (ex-RMA)',
+    level: `${CANONICAL_IDENTITY.counts.academyDisciplines} disciplines`,
+    title: CANONICAL_IDENTITY.marks.academy,
     text: 'Cours individuels, ateliers collectifs et programme « Vacances Utiles » restitué sur scène.',
     link: '/rma',
     linkLabel: 'Voir les programmes',
   },
   {
     level: 'Manuel 68 p.',
-    title: 'Collection LES ZIKOS®',
+    title: CANONICAL_IDENTITY.marks.publication,
     text: 'Méthodes d’apprentissage ancrées dans les réalités rythmiques africaines et internationales.',
     link: '/pedagogie#publications',
     linkLabel: 'Découvrir l’ouvrage',
@@ -195,7 +210,7 @@ const RESEARCH_AND_PROJECTS = [
     category: 'Musicologie & Médias',
     title: 'Musique à l’image & cinéma africain',
     detail:
-      'Travaux de Master II (Université de Yaoundé I) et cours supérieurs (ESAS Lomé) sur la dramaturgie sonore.',
+      'Travaux de Master II à l’INMAAC — Université d’Abomey-Calavi (2017) et enseignement supérieur en musicologie appliquée.',
     badge: 'Master II & Enseignement',
     to: '/culture-recherche',
     linkLabel: 'Voir les recherches',
@@ -424,10 +439,11 @@ export default function Home() {
                 De la scène piano-bar live à la recherche musicologique, de la pédagogie structurée à l’innovation musicale par l’IA.
               </p>
               <p className="mt-3 max-w-2xl text-sm leading-relaxed text-ivory/80 md:text-base">
-                {MASTER_IDENTITY.positionnement.accrocheAccueil} Trois pôles d’intervention —{' '}
-                <strong className="text-ivory">Le Pianobariste™</strong>,{' '}
-                <strong className="text-ivory">A Laiz Academy</strong> et{' '}
-                <strong className="text-ivory">Musicien Augmenté™</strong> — fédérés par le concept culturel{' '}
+                {MASTER_IDENTITY.positionnement.accrocheAccueil} Quatre pôles —{' '}
+                <strong className="text-ivory">{CANONICAL_IDENTITY.marks.pianist}</strong>,{' '}
+                <strong className="text-ivory">{CANONICAL_IDENTITY.marks.musicologist}</strong>,{' '}
+                <strong className="text-ivory">{CANONICAL_IDENTITY.marks.academy}</strong> et{' '}
+                <strong className="text-ivory">{CANONICAL_IDENTITY.marks.augmented}</strong> — fédérés par le concept culturel{' '}
                 <strong className="text-ivory">A Laiz Ô Pays</strong>.
               </p>
             </Reveal>
@@ -444,7 +460,7 @@ export default function Home() {
                   Réserver ou demander un devis
                 </Btn>
                 <a
-                  href="#trois-univers"
+                  href="#quatre-poles"
                   className="btn btn-ghost border-white/25 hover:border-gold/60"
                 >
                   Explorer l’écosystème ↓
@@ -475,7 +491,7 @@ export default function Home() {
                   <span>WhatsApp direct · {SITE.phones[0].display} ↗</span>
                 </a>
                 <span className="hidden text-ivory/30 sm:inline">•</span>
-                <span>Réponse chiffrée sous 48 h ouvrées · Yaoundé, Afrique & International</span>
+                <span>Réponse chiffrée sous {IDENTITY.responseTime} · Yaoundé, Afrique & International</span>
               </div>
             </Reveal>
           </div>
@@ -498,7 +514,7 @@ export default function Home() {
                 <p className="mt-1 font-mono text-[0.65rem] uppercase tracking-wider text-ivory/85">
                   Expérience scénique
                 </p>
-                <p className="mt-1 text-xs text-ivory/65">+440 titres au répertoire · Piano-bar & galas</p>
+                <p className="mt-1 text-xs text-ivory/65">{CANONICAL_IDENTITY.counts.repertoire} titres documentés · répertoire évolutif</p>
               </div>
             </Reveal>
             <Reveal delay={60}>
@@ -514,7 +530,7 @@ export default function Home() {
               <div className="border-l-2 border-gold/60 pl-4 md:pl-5">
                 <p className="font-display text-3xl text-gold sm:text-4xl">N1–N4</p>
                 <p className="mt-1 font-mono text-[0.65rem] uppercase tracking-wider text-ivory/85">
-                  Permis de Jouer™ & LES ZIKOS®
+                  Permis de Jouer™ & LES ZIKOS™
                 </p>
                 <p className="mt-1 text-xs text-ivory/65">Référentiel progressif & manuel 68 pages</p>
               </div>
@@ -542,14 +558,14 @@ export default function Home() {
       </section>
 
       {/* ========================================================================= */}
-      {/* NIVEAU 2 : DÉCOUVERTE — TROIS UNIVERS + SOCLE MUSICOLOGIQUE               */}
+      {/* NIVEAU 2 : DÉCOUVERTE — QUATRE PÔLES                                      */}
       {/* ========================================================================= */}
-      <Section tone="ink" id="trois-univers">
+      <Section tone="ink" id="quatre-poles">
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <Reveal>
-            <ChapterMark num="01" label="Créer · Transmettre · Augmenter · Développer" />
+            <ChapterMark num="01" label={CANONICAL_IDENTITY.signature} />
             <Display size="lg" className="mt-5 max-w-3xl">
-              Trois univers complémentaires, reliés par la recherche et le terrain
+              Quatre pôles complémentaires, reliés par la recherche et le terrain
             </Display>
           </Reveal>
           <Reveal delay={80}>
@@ -560,8 +576,8 @@ export default function Home() {
           </Reveal>
         </div>
 
-        <div className="mt-11 grid gap-6 lg:grid-cols-3">
-          {THREE_UNIVERSES.map((u, i) => (
+        <div className="mt-11 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+          {FOUR_POLES.map((u, i) => (
             <Reveal key={u.brand} delay={i * 75}>
               <Card className="flex h-full flex-col justify-between border-white/12 bg-ink-2 p-7 transition-colors hover:border-gold/55">
                 <div>
@@ -593,7 +609,7 @@ export default function Home() {
                   <Btn
                     to={u.ctaTo}
                     variant={i === 0 ? 'gold' : 'ghost'}
-                    onClick={() => trackCtaClick(u.ctaTrack, u.ctaTo, 'three_universes')}
+                    onClick={() => trackCtaClick(u.ctaTrack, u.ctaTo, 'four_poles')}
                     className="w-full justify-center text-center !py-3 !text-xs"
                   >
                     {u.ctaLabel}
@@ -631,15 +647,15 @@ export default function Home() {
                 <span className="bg-gold px-2.5 py-1 text-[0.62rem] font-bold uppercase tracking-[0.2em] text-ink">
                   Socle transversal
                 </span>
-                <Eyebrow>Musicologie · Recherche · A Laiz Ô Pays</Eyebrow>
+                <Eyebrow>Socle transversal · A Laiz Ô Pays</Eyebrow>
               </div>
               <h3 className="mt-3 font-display text-2xl leading-snug text-ivory sm:text-3xl">
                 La musicologie et la sauvegarde patrimoniale comme colonne vertébrale
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-ivory/75">
-                Titulaire d’une Licence en Arts et Management Culturel (Université de Dschang) et d’un{' '}
+                Titulaire d’une Licence en Arts et Management Culturel (Université de Dschang, 2013) et d’un{' '}
                 <strong className="text-ivory">Master II en Musicologie appliquée aux médias</strong>{' '}
-                (Université de Yaoundé I), Hervé Nanfang relie l’analyse scientifique à la création scénique,
+                (INMAAC — Université d’Abomey-Calavi, 2017), Hervé Nanfang relie l’analyse scientifique à la création scénique,
                 aux méthodes d’apprentissage et à l’univers culturel <strong className="text-ivory">A Laiz Ô Pays</strong>.
               </p>
               <div className="mt-5 flex flex-wrap items-center gap-5">
@@ -678,7 +694,7 @@ export default function Home() {
               Présence musicale sur mesure pour hôtels, galas et événements
             </Display>
             <Body className="mt-4">
-              Plus de 440 titres arrangés en direct — standards jazz, chanson française, variété internationale,
+              {CANONICAL_IDENTITY.counts.repertoire} titres documentés, répertoire évolutif — standards jazz, chanson française, variété internationale,
               musiques camerounaises et gospel — avec régie acoustique autonome ou piano à queue.
             </Body>
 
@@ -704,7 +720,7 @@ export default function Home() {
               <Btn to="/reservation?type=booking" variant="gold">
                 Vérifier une disponibilité
               </Btn>
-              <ArrowLink to="/musique">Répertoire complet (+440 titres) & extraits</ArrowLink>
+              <ArrowLink to="/musique">Répertoire complet ({CANONICAL_IDENTITY.counts.repertoire} titres) & extraits</ArrowLink>
             </div>
           </Reveal>
         </div>
@@ -722,7 +738,7 @@ export default function Home() {
             </Display>
             <Lead className="text-base">
               Une double dynamique reliant l’apprentissage musical par paliers (<strong className="text-ivory">Permis de Jouer™</strong>,{' '}
-              <strong className="text-ivory">LES ZIKOS®</strong>), les conférences académiques et les travaux de recherche.
+              <strong className="text-ivory">LES ZIKOS™</strong>), les conférences académiques et les travaux de recherche.
             </Lead>
           </div>
         </Reveal>
@@ -1123,7 +1139,7 @@ export default function Home() {
       <CtaBand
         eyebrow="Prestation Live · Formation · Conférence · Accompagnement IA"
         title="Construisons votre prochain événement, programme de formation ou projet musical."
-        text="Le Pianobariste™ (depuis 2007), A Laiz Academy, conférences institutionnelles ou accompagnement Musicien Augmenté™ : réponse chiffrée sous 48 h."
+        text={`Le Pianobariste™ (depuis 2007), A Laiz Academy, conférences institutionnelles ou accompagnement Musicien Augmenté™ : réponse chiffrée sous ${IDENTITY.responseTime}.`}
         primary={{ label: 'Réserver ou demander un devis', to: '/reservation' }}
         secondary={{ label: 'Consulter les offres détaillées', to: '/services' }}
       />

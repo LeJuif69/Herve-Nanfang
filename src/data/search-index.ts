@@ -176,7 +176,7 @@ export function buildSearchIndex(): SearchItem[] {
   items.push(
     {
       id: 'proj-rma',
-      title: 'RMA — Racines Musicales Academy®',
+      title: 'A Laiz Academy — Formation musicale',
       subtitle: 'Formation musicale d’excellence & Pédagogie',
       category: 'pedagogie',
       categoryLabel: 'Projets & Marques',

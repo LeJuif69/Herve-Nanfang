@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import { NAV_PRIMARY, NAV_SECONDARY, SITE } from '../data/site'
+import { CANONICAL_IDENTITY } from '../data/identity'
 import { useCommandMenu } from '../lib/command-menu-context'
 
 export default function Header() {
@@ -135,7 +136,7 @@ export default function Header() {
                 Hervé Nanfang
               </span>
               <span className="mt-1 block text-[0.55rem] font-semibold uppercase tracking-[0.34em] text-gold/80">
-                Créer · Transmettre · Augmenter · Développer
+                {CANONICAL_IDENTITY.signature}
               </span>
             </span>
           </Link>

@@ -1,13 +1,13 @@
-# Dossier à compléter — identité et données vérifiables
+# Suivi — identité et données vérifiables
 
 **Destinataire : Hervé Nanfang.**
-Ce document est le seul élément qui bloque le passage du site en version définitive.
+Ce document distingue les informations confirmées des éléments qui restent à valider.
 Chaque ligne correspond à une information **vérifiable** que le site ne peut pas inventer.
 
-**Méthode :** remplissez directement dans les champs `→`, puis renvoyez-moi le fichier.
-Je reporte les valeurs dans `src/data/identity.ts` (Master Identity) et dans
-`src/data/site.ts` : **tout le site se met à jour automatiquement** — pages, titres SEO,
-données structurées, sitemap, kit presse — sans qu'aucun autre fichier soit touché.
+**Méthode :** complétez uniquement les champs encore marqués `→`.
+Les données confirmées sont centralisées dans `src/data/identity.ts` (Master Identity) et
+`src/data/site.ts`; toutes les pages ne se mettent pas automatiquement à jour :
+Les titres SEO, données structurées, sitemap et kit presse doivent être vérifiés séparément.
 
 > Règle appliquée depuis le début : aucune information n'est devinée. Laisser vide est
 > préférable à remplir approximativement. Une information fausse sur un site
@@ -15,15 +15,15 @@ données structurées, sitemap, kit presse — sans qu'aucun autre fichier soit 
 
 ---
 
-## P0 — Bloquant pour la mise en ligne
+## Données restantes à confirmer
 
 ### 1. Domaine
 
 | Champ | Valeur |
 |---|---|
-| Nom de domaine définitif | → |
-| Variante avec `www` (oui / non) | → |
-| Domaine actuel s'il diffère | → |
+| Nom de domaine définitif | https://hervenanfang.art |
+| Variante avec `www` (oui / non) | Non — utiliser l’URL canonique ci-dessus |
+| Domaine actuel s'il diffère | Aucun |
 
 *Utilisé dans :* `index.html`, `sitemap.xml`, `robots.txt`, balises `canonical`, Open Graph,
 `@id` de toutes les données Schema.org.
@@ -34,8 +34,8 @@ données structurées, sitemap, kit presse — sans qu'aucun autre fichier soit 
 
 | Champ | Valeur |
 |---|---|
-| Email professionnel général / booking | racinesmusicalesacademy@gmail.com |
-| Email RMA | racinesmusicalesacademy@gmail.com |
+| Email professionnel général / booking | hello@hervenanfang.art |
+| Email A Laiz Academy | contact@hervenanfang.art |
 | Téléphone / WhatsApp | +237 694 72 34 92 · +237 682 18 02 66 |
 | Adresse postale (si à afficher) | → |
 
@@ -51,7 +51,8 @@ comprendre qu'il s'agit d'une seule et même entité**. C'est un prérequis du K
 | YouTube (chaîne officielle) | https://www.youtube.com/@herve_nanfang | Hervé Nanfang |
 | LinkedIn | https://www.linkedin.com/in/herve-nanfang-317bb2b1/ | Hervé Nanfang |
 | Facebook (page officielle) | https://www.facebook.com/herve.nanfang.officiel/ | Hervé Nanfang |
-| Instagram (@alaiz_music) | https://instagram.com/alaizprod | @alaiz_music |
+| Instagram (@alaizopays) | https://www.instagram.com/alaizopays/ | @alaizopays |
+| Threads (@alaizopays) | https://www.threads.com/@alaizopays | @alaizopays |
 | TikTok (compte officiel) | https://www.tiktok.com/@hervey.nanfang | Hervé Nanfang |
 | Autre (SoundCloud, Spotify, X…) | → | → |
 
@@ -71,15 +72,22 @@ identiques sur ces profils ? (voir `docs/IDENTITE-VISUELLE.md`)
 | ATMC (CFMIA) | Cameroun | 2021 | Culture musicale, histoire et analyse musicale | Remplaçant |
 | Scolaire & Instituts | Yaoundé & Cotonou | 2015–2023 | Éducation musicale, notation MAO (Jean-Tabi, EFB Saint-Hubert, L'Excellence, Arbre à Musique) | Enseignant |
 
+### Diplômes (Confirmés ✅)
+
+| Diplôme | Établissement | Année |
+|---|---|---|
+| Master II en Musicologie appliquée aux médias | INMAAC — Université d’Abomey-Calavi | 2017 |
+| Licence en Arts et Management Culturel | Université de Dschang | 2013 |
+
 ---
 
 ### 5. Publications et méthodes (Consolidé ✅)
 
 | Titre | Type | Éditeur / support | Année | Statut |
 |---|---|---|---|---|
-| LES ZIKOS® | Manuel pédagogique (68 p.) | Hervé Nanfang / A Laiz Ô Pays | 2026 | En cours de restructuration éditoriale |
-| Permis de Jouer™ | Dispositif de progression N1 à N4 | RMA | Méthode continue | Actif |
-| RMA-01 | Socle d'apprentissage (Pulsation & Body) | RMA | 2026 | Actif |
+| LES ZIKOS™ | Manuel pédagogique (68 p.) | Hervé Nanfang / A Laiz Ô Pays | 2026 | En cours de restructuration éditoriale |
+| Permis de Jouer™ | Dispositif de progression N1 à N4 | A Laiz Academy | Méthode continue | Actif |
+| ALA-01 | Socle d'apprentissage (Pulsation & Body) | A Laiz Academy | 2026 | Actif |
 | Tswefap | Système d'écriture & manuel de référence | Projet Batoufam | Recherche | En cours |
 | Musiques de film & médias | Communications scientifiques | Université / Colloques | Recherche | Actif (Harry Potter, cinéma d'horreur) |
 | Music’Arts Thérapie | Ouvrage scientifique | Recherche | À paraître | En préparation |
@@ -92,7 +100,7 @@ identiques sur ces profils ? (voir `docs/IDENTITE-VISUELLE.md`)
 |---|---|---|---|---|
 | Le Pianobariste™ | Prestations live continues | Depuis 2007 | Chant & Clavier | Standards jazz, blues, variété, musiques africaines |
 | Le Concert des Guérisseurs | Création & musicologie | 2020–2022 | Compositeur, arrangeur, piano | Percussions et piano (thérapies pygmées / African Wizarding Music) |
-| Programme RMA « Vacances Utiles » | Restitution artistique | 2026 | Directeur pédagogique | 5 disciplines (restitution Damas–Petits Génies, Yaoundé) |
+| Programme A Laiz Academy « Vacances Utiles » | Restitution artistique | 2026 | Directeur pédagogique | 6 disciplines (restitution Damas–Petits Génies, Yaoundé) |
 
 ---
 
@@ -101,10 +109,10 @@ identiques sur ces profils ? (voir `docs/IDENTITE-VISUELLE.md`)
 | Projet | Structure parente | Statut réel | Rôle au sein de l'écosystème |
 |---|---|---|---|
 | A Laiz Ô Pays | Hervé Nanfang (Identité centrale) | Actif (Concept fondateur) | Univers créatif et culturel fédérateur (créé vers 2010–2011) |
-| Alaiz Music | Hervé Nanfang / A Laiz Ô Pays | Actif | Création, production musicale et ingénierie sonore |
-| Alaiz Patrimoine | Hervé Nanfang / A Laiz Ô Pays | Actif | Valorisation patrimoniale, culturelle et territoriale |
-| Racines Musicales Academy® | Hervé Nanfang / A Laiz Ô Pays | Actif | Formation musicale, programmes intensifs et curricula |
-| Permis de Jouer™ | RMA / Hervé Nanfang | Actif | Système d'évaluation et de progression instrument-agnostique |
+| Production musicale & ingénierie sonore | Hervé Nanfang / A Laiz Ô Pays | Activité | Création, production musicale et ingénierie sonore |
+| Recherche & patrimoine | Hervé Nanfang / A Laiz Ô Pays | Axe de travail | Documentation et valorisation patrimoniale, culturelle et territoriale |
+| A Laiz Academy | Hervé Nanfang / A Laiz Ô Pays | Actif | Formation musicale, programmes intensifs et curricula |
+| Permis de Jouer™ | A Laiz Academy / Hervé Nanfang | Actif | Système d'évaluation et de progression instrument-agnostique |
 | Musicien Augmenté™ | Hervé Nanfang | Actif (Signature) | IA appliquée à la création, méthode et conférences |
 
 ---
@@ -114,7 +122,7 @@ identiques sur ces profils ? (voir `docs/IDENTITE-VISUELLE.md`)
 | Type d'événement / Lieu | Répertoire | Période | Formats |
 |---|---|---|---|
 | Hôtels, lounges, restaurants, cabarets, mariages, cérémonies privées et institutionnelles | Jazz, blues, variété internationale, musiques africaines | Depuis 2007 | Solo (chant/piano), duo, live band |
-| Damas–Petits Génies (Yaoundé) | Restitution collective | Août 2026 | Ensemble instrumental & vocal RMA |
+| Damas–Petits Génies (Yaoundé) | Restitution collective | Août 2026 | Ensemble instrumental & vocal A Laiz Academy |
 
 ---
 
@@ -127,6 +135,10 @@ identiques sur ces profils ? (voir `docs/IDENTITE-VISUELLE.md`)
 | Hébergeur | Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, USA |
 | Droit applicable | Droit camerounais |
 | RCCM / Numéro de contribuable | Délivré sur demande administrative / contractuelle |
+
+**Suivi juridique interne — ne pas publier :** la durée de conservation des demandes de
+contact fixée à trois ans dans la politique de confidentialité reste à confirmer par une
+relecture juridique avant de considérer ce point comme clos.
 
 ---
 

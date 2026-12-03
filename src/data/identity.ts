@@ -40,6 +40,36 @@ export type LienOfficiel = {
   verifie: boolean
 }
 
+export const CANONICAL_IDENTITY = {
+  signature: 'Créer · Comprendre · Transmettre · Innover',
+  emails: {
+    general: 'hello@hervenanfang.art',
+    academy: 'contact@hervenanfang.art',
+  },
+  responseTime: '48 h ouvrées',
+  counts: {
+    academyDisciplines: 6,
+    conferences: 6,
+    journalSeries: 8,
+    repertoire: 441,
+  },
+  deliverableTitle: 'Extrait officiel du Manuel LES ZIKOS™ — Tomes 1 & 2',
+  marks: {
+    pianist: 'Le Pianobariste™',
+    musicologist: 'Le Musicologue',
+    academy: 'A Laiz Academy',
+    method: 'Permis de Jouer™',
+    augmented: 'Musicien Augmenté™',
+    publication: 'LES ZIKOS™',
+    founderConcept: 'A Laiz Ô Pays',
+  },
+  liveFormats: {
+    solo: 'Format Solo Prestige',
+    duo: 'Format Duo Signature',
+    ensemble: 'Format Formation Élargie',
+  },
+} as const
+
 /* -------------------------------------------------------------------------- */
 /* MASTER IDENTITY                                                             */
 /* -------------------------------------------------------------------------- */
@@ -57,7 +87,7 @@ export const MASTER_IDENTITY = {
       'le Musicologue',
       'le Musicien Augmenté',
     ],
-    signature: 'Créer. Transmettre. Augmenter. Développer.',
+    signature: CANONICAL_IDENTITY.signature,
     structureMere: 'A Laiz Ô Pays',
     conceptFondateur: 'A Laiz Ô Pays',
     roles: [
@@ -101,7 +131,7 @@ export const MASTER_IDENTITY = {
 
     /** Meta description — conforme au brief éditorial validé. */
     metaDescription:
-      'Hervé Nanfang — Le Pianobariste™ : piano-bar live (440+ titres), composition, pédagogie Permis de Jouer™ et Musicien Augmenté™ par l’IA au Cameroun.',
+    'Hervé Nanfang — Le Pianobariste™ : piano-bar live (441 titres documentés), composition, pédagogie Permis de Jouer™ et Musicien Augmenté™ par l’IA au Cameroun.',
 
     /**
      * DÉSAMBIGUÏSATION — affichée sur le site et exposée en Schema.org
@@ -231,11 +261,11 @@ export const MASTER_IDENTITY = {
     { annee: '2021', titre: 'ATMC (CFMIA)', detail: 'Professeur remplaçant d’enseignement artistique : culture musicale, histoire et analyse musicale.' },
     { annee: '2021–2022', titre: 'Institut des Beaux-Arts de Nkongsamba', detail: 'Enseignant remplaçant en musicologie : histoire de la musique, analyse d’œuvres, musiques de films, intermédiarité et politiques musicales.' },
     { annee: '2022–2023', titre: 'EFB Saint-Hubert, Cotonou', detail: 'Enseignement des arts plastiques et de l’histoire de l’art.' },
-    { annee: '2022–2026', titre: 'ISMA (Bénin)', detail: 'Enseignant : contribution à la formation supérieure dans les métiers des arts et technologies du son.' },
+    { annee: '2022–2026', titre: 'ISMA (Bénin)', detail: 'A enseigné dans les métiers des arts et des technologies du son.' },
     { annee: 'Depuis 2022', titre: 'ESAS de Lomé', detail: 'Enseignant à l’École Supérieure des Arts du Spectacle : MAO, musicologie appliquée aux médias visuels et technique de composition musicale.' },
     { annee: '2023', titre: 'Collège bilingue L’Excellence, Odza', detail: 'Éducation musicale en milieu scolaire.' },
-    { annee: 'Master II', titre: 'Musicologie appliquée aux médias', detail: 'Université de Yaoundé I : spécialisation en MAO, analyse de bandes originales (Harry Potter, cinéma d’horreur africain) et convergence IA.' },
-    { annee: '2026', titre: 'A Laiz Academy « Vacances Utiles » & Les Zikos', detail: 'Programme intensif en 5 disciplines (restitution Damas–Petits Génies, Yaoundé) et restructuration du manuel pédagogique (68 p.).' },
+    { annee: '2017', titre: 'Master II en Musicologie appliquée aux médias', detail: 'INMAAC — Université d’Abomey-Calavi.' },
+    { annee: '2026', titre: 'A Laiz Academy « Vacances Utiles » & LES ZIKOS™', detail: 'Programme intensif en 6 disciplines et restructuration du manuel pédagogique (68 p.), avec restitution à Damas–Petits Génies, Yaoundé.' },
     { annee: 'Aujourd’hui', titre: 'A Laiz Ô Pays & Musicien Augmenté', detail: 'Manifeste culturel A Laiz Ô Pays et programmes signatures : scène (Le Pianobariste), formation (A Laiz Academy, ex-RMA), recherche patrimoniale (Tswefap), production studio et intégration éthique de l’IA (Musicien Augmenté).' },
   ],
 
@@ -305,9 +335,9 @@ export const MASTER_IDENTITY = {
       },
       {
         type: 'institution',
-        intitule: 'Université de Yaoundé I',
-        detail: 'Master II en Musicologie appliquée aux médias (MAO, médias audiovisuels et technologies créatives).',
-        annee: '2024',
+        intitule: 'INMAAC — Université d’Abomey-Calavi',
+        detail: 'Master II en Musicologie appliquée aux médias.',
+        annee: '2017',
       },
     ] as Preuve[],
     lieux: [
@@ -344,14 +374,14 @@ export const MASTER_IDENTITY = {
       {
         type: 'lieu',
         intitule: 'Espace Damas–Petits Génies (Yaoundé)',
-        detail: 'Scène de restitution collective du programme intensif A Laiz Academy Vacances Utiles 2026 (5 disciplines instrumentales & vocales).',
+        detail: 'Scène de restitution collective du programme intensif A Laiz Academy Vacances Utiles 2026 (6 disciplines).',
         annee: 'Août 2026',
       },
     ] as Preuve[],
     publications: [
       {
         type: 'publication',
-        intitule: 'LES ZIKOS®',
+        intitule: 'LES ZIKOS™',
         detail: 'Manuel pédagogique en restructuration éditoriale et graphique (68 pages) : progression, activités et notions fondamentales.',
         annee: '2026',
       },
@@ -396,7 +426,7 @@ export const MASTER_IDENTITY = {
       {
         type: 'oeuvre',
         intitule: 'Programme A Laiz Academy « Vacances Utiles » 2026',
-        detail: 'Cursus intensif sur 7 semaines en 5 disciplines (piano, guitare, basse, batterie, voix) avec restitution artistique collective.',
+        detail: 'Cursus intensif sur 7 semaines en 6 disciplines musicales avec restitution artistique collective.',
         annee: '2026',
       },
     ] as Preuve[],
@@ -409,7 +439,7 @@ export const MASTER_IDENTITY = {
       'ISMA (Bénin)',
       'Institut des Beaux-Arts de Nkongsamba',
       'IFCPA / CRTV',
-      'Université de Yaoundé I',
+      'INMAAC — Université d’Abomey-Calavi',
       'Université de Dschang',
     ],
     disciplines: [
@@ -424,7 +454,7 @@ export const MASTER_IDENTITY = {
     dispositifs: [
       'A Laiz Academy (anciennement Racines Musicales Academy)',
       'Permis de Jouer™ (N1 à N4)',
-      'LES ZIKOS® (manuel de 68 pages)',
+      'LES ZIKOS™ (manuel de 68 pages)',
       'ALA-01 — Fondamentaux du Musicien (Pulsation & Body, ex-RMA-01)',
       'Programme Vacances Utiles (7 semaines)',
     ],
@@ -586,6 +616,8 @@ export const MASTER_IDENTITY = {
 export const IDENTITY = {
   name: MASTER_IDENTITY.identite.nom,
   signature: MASTER_IDENTITY.identite.signature,
+  emails: CANONICAL_IDENTITY.emails,
+  responseTime: CANONICAL_IDENTITY.responseTime,
   roles: MASTER_IDENTITY.identite.roles,
   rolesLine: MASTER_IDENTITY.identite.rolesLine,
   city: MASTER_IDENTITY.identite.base,

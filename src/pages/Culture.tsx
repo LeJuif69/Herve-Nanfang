@@ -95,7 +95,7 @@ export default function Culture() {
           <Stat value="6" label="Axes de travail" />
           <Stat value="2" label="Terrains documentés" />
           <Stat value="5" label="Questions ouvertes" />
-          <Stat value="4" label="Séries du Journal" />
+          <Stat value={String(JOURNAL_SERIES.length).padStart(2, '0')} label="Séries du Journal" />
         </div>
       </PageHero>
 

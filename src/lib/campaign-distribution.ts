@@ -7,6 +7,7 @@ import type {
 } from './admin-types'
 import { computeSocialPostHash } from './admin-types'
 import { addDaysToDateStr, siteUrl } from './social-generator'
+import { CANONICAL_IDENTITY } from '../data/identity'
 
 /**
  * Options pour la génération de paramètres UTM normalisés.
@@ -50,7 +51,7 @@ export interface CampaignDistributionPlan {
 /**
  * Générateur de Campagne de Distribution Multicanal NANHÉ
  * 
- * Signature de marque : Créer · Transmettre · Augmenter · Développer
+ * Signature de marque 2026 : Créer · Comprendre · Transmettre · Innover
  * 
  * Génère les 9 formats éditoriaux adaptés à partir d'un article original :
  * 1. Résumé éditorial de marque (J0)
@@ -466,7 +467,7 @@ Prenez le temps de faire résonner ces principes sur votre instrument ou dans vo
 Avec toute ma considération musicale,
 
 Hervé Nanfang
-Pianobariste · Musicologue · Fondateur Racines Musicales Academy®
+${CANONICAL_IDENTITY.marks.pianist} · Musicologue · Fondateur ${CANONICAL_IDENTITY.marks.academy}
 https://hervenanfang.art`
 
   assets.push({
@@ -592,7 +593,7 @@ ${thirdSection?.paragraphs?.slice(1).join('\n\n') || ''}
 ---
 
 ### À propos de l'auteur
-**Hervé Nanfang** est pianobariste professionnel, arrangeur et musicologue basé à Yaoundé (Cameroun). Créateur du concept culturel **A Laiz Ô Pays** et fondateur de la **Racines Musicales Academy®**, il explore les passerelles entre traditions orales polyrythmiques d'Afrique centrale, sonorisation acoustique haute fidélité et technologies d'intelligence artificielle éthique.
+**Hervé Nanfang** est pianobariste professionnel, arrangeur et musicologue basé à Yaoundé (Cameroun). Créateur du concept culturel **A Laiz Ô Pays** et fondateur d’**A Laiz Academy**, il explore les passerelles entre traditions orales polyrythmiques d'Afrique centrale, sonorisation acoustique haute fidélité et technologies d'intelligence artificielle éthique.
 
 Pour découvrir son répertoire live, ses masterclasses et ses autres travaux de recherche :
 👉 [Consulter le site officiel d’Hervé Nanfang](${utmMedium})`
@@ -651,7 +652,7 @@ Le texte complet et les références méthodologiques sont consultables à cette
 ${utmPress}
 
 ### Bio concise de l'auteur :
-Hervé Nanfang est pianobariste, musicologue et formateur. Créateur du concept A Laiz Ô Pays et fondateur de la Racines Musicales Academy® (RMA), il intervient régulièrement sur les questions de préservation du patrimoine immatériel et d'intégration éthique des technologies de production.
+Hervé Nanfang est pianobariste, musicologue et formateur. Créateur du concept A Laiz Ô Pays et fondateur d’A Laiz Academy, il intervient sur la préservation du patrimoine immatériel et l'intégration éthique des technologies de production.
 
 Je reste à votre entière disposition pour échanger et adapter ce texte aux exigences de votre ligne éditoriale.
 

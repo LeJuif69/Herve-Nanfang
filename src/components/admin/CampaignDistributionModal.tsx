@@ -8,6 +8,7 @@ import {
   generateArticleCampaignDistribution,
   PLATFORM_CONFIG,
 } from '../../lib/social-generator'
+import { CANONICAL_IDENTITY } from '../../data/identity'
 
 interface CampaignDistributionModalProps {
   isOpen: boolean
@@ -84,7 +85,7 @@ export const CampaignDistributionModal: React.FC<CampaignDistributionModalProps>
     const fullDossier = [
       `# DOSSIER DE DISTRIBUTION MULTICANAL : « ${currentArticle.title} »`,
       `Date de lancement : ${baseDate} | URL Canonique : ${campaignPlan.canonicalUrl}`,
-      `Signature de marque : Créer · Transmettre · Augmenter · Développer`,
+      `Signature de marque : ${CANONICAL_IDENTITY.signature}`,
       '\n' + '='.repeat(80) + '\n',
       campaignPlan.assets.map((a) => {
         const text = editedAssets[a.type] !== undefined ? editedAssets[a.type] : a.content
@@ -161,7 +162,7 @@ export const CampaignDistributionModal: React.FC<CampaignDistributionModalProps>
                 Générateur de Distribution Multicanal
               </span>
               <span className="text-xs text-ivory/50">
-                Signature : <strong className="text-ivory">Créer · Transmettre · Augmenter · Développer</strong>
+                Signature : <strong className="text-ivory">{CANONICAL_IDENTITY.signature}</strong>
               </span>
             </div>
             <h2 className="mt-1 font-display text-xl sm:text-2xl text-ivory">

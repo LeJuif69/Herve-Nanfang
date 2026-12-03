@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { LIVE_PERFORMANCES, PRESTIGE_VENUES } from '../data/music'
+import { CANONICAL_IDENTITY } from '../data/identity'
 import { videos } from '../data/videos'
 import type { Video } from '../data/videos'
 import VideoCard from './VideoCard'
@@ -110,7 +111,7 @@ export default function HomeFeaturedVideos({ chapterNum = '05' }: HomeFeaturedVi
                     to="/musique#pianobariste"
                     className="text-xs font-semibold uppercase tracking-[0.16em] text-gold hover:underline"
                   >
-                    Écouter le répertoire (+440 titres) →
+                    Écouter le répertoire ({CANONICAL_IDENTITY.counts.repertoire} titres documentés) →
                   </Link>
                 </div>
               </div>

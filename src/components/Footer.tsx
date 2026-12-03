@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { NAV_PRIMARY, NAV_SECONDARY, SITE } from '../data/site'
-import { IDENTITY } from '../data/identity'
+import { CANONICAL_IDENTITY, IDENTITY } from '../data/identity'
 import { Container, Eyebrow, Rule } from './ui'
 import SocialButtons from './SocialButtons'
 import { trackFormSubmitSuccess, trackLeadConversion } from '../lib/ad-pixels'
@@ -9,10 +9,10 @@ import { OPEN_COOKIE_SETTINGS_EVENT } from './CookieConsent'
 import { hasAnalyticsConsent, trackGA4 } from '../lib/ga4'
 
 const DERIVED_MARKS = [
-  { name: 'A Laiz Ô Pays', role: 'Manifeste & philosophie culturelle fondatrice' },
-  { name: 'Le Pianobariste', role: 'Signature scénique piano-bar live (depuis 2007)' },
-  { name: 'A Laiz Academy', role: 'Académie de formation, pédagogie & Permis de Jouer' },
-  { name: 'Musicien Augmenté', role: 'Approche méthodologique, recherche & conférences IA' },
+  { name: CANONICAL_IDENTITY.marks.founderConcept, role: 'Manifeste & philosophie culturelle fondatrice' },
+  { name: CANONICAL_IDENTITY.marks.pianist, role: 'Signature scénique piano-bar live (depuis 2007)' },
+  { name: CANONICAL_IDENTITY.marks.academy, role: 'Académie de formation, pédagogie & Permis de Jouer' },
+  { name: CANONICAL_IDENTITY.marks.augmented, role: 'Approche méthodologique, recherche & conférences IA' },
 ]
 
 export default function Footer() {
@@ -43,7 +43,7 @@ export default function Footer() {
             </div>
             <p className="mt-5 text-sm leading-relaxed text-ivory/55">{IDENTITY.bios.court}</p>
             <p className="mt-5 text-[0.7rem] font-semibold uppercase tracking-[0.22em] text-gold/80">
-              Créer. Transmettre. Augmenter. Développer.
+              {CANONICAL_IDENTITY.signature}
             </p>
           </div>
 

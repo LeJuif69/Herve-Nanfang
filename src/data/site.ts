@@ -2,16 +2,16 @@
  * Configuration centrale du site — SOURCE CANONIQUE
  * Toutes les plateformes et marques dérivées doivent pointer vers ce domaine.
  *
- * Coordonnées confirmées. L’adresse générale / booking utilise l’email RMA
- * activement utilisé pour la réception des demandes et les parcours de contact.
+ * Coordonnées confirmées. hello@ est l’adresse générale et booking ;
+ * contact@ est réservé aux demandes A Laiz Academy.
  */
 
-import { IDENTITY, MASTER_IDENTITY } from './identity'
+import { CANONICAL_IDENTITY, IDENTITY, MASTER_IDENTITY } from './identity'
 
 export const SITE = {
   name: 'Hervé Nanfang',
   url: 'https://hervenanfang.art',
-  tagline: 'Créer. Transmettre. Augmenter. Développer.',
+  tagline: CANONICAL_IDENTITY.signature,
   signatureLong: IDENTITY.positioningLine,
   /** Description de référence — identique sur toutes les plateformes. */
   referenceDescription: IDENTITY.referenceDescription,
@@ -19,9 +19,9 @@ export const SITE = {
   roles: IDENTITY.roles,
   rolesShort: IDENTITY.rolesLine,
   city: IDENTITY.city,
-  emailContact: 'hello@hervenanfang.art',
-  emailAcademy: 'contact@hervenanfang.art',
-  emailRma: 'contact@hervenanfang.art',
+  emailContact: CANONICAL_IDENTITY.emails.general,
+  emailAcademy: CANONICAL_IDENTITY.emails.academy,
+  emailRma: CANONICAL_IDENTITY.emails.academy,
   phones: [
     { display: '+237 694 72 34 92', tel: '+237694723492', whatsapp: '237694723492' },
     { display: '+237 682 18 02 66', tel: '+237682180266', whatsapp: '237682180266' },
@@ -93,24 +93,24 @@ export const PILLARS: Pillar[] = [
   },
   {
     index: '02',
-    verb: 'Transmettre',
-    keywords: 'Pédagogie · Recherche · Culture',
-    text: "Rendre le savoir musical transmissible par l'enseignement, l'analyse et la recherche.",
-    to: '/pedagogie',
+    verb: 'Comprendre',
+    keywords: 'Musicologie · Recherche · Patrimoine',
+    text: "Étudier les musiques, leurs contextes et leurs patrimoines pour éclairer la pratique.",
+    to: '/culture-recherche',
   },
   {
     index: '03',
-    verb: 'Augmenter',
-    keywords: 'IA · Technologie · Innovation',
-    text: "Mettre l'intelligence artificielle et la technologie au service du musicien, sans le remplacer.",
-    to: '/ia-technologie',
+    verb: 'Transmettre',
+    keywords: 'Pédagogie · Formation · Méthodes',
+    text: "Rendre le savoir musical transmissible par l'enseignement et des parcours structurés.",
+    to: '/pedagogie',
   },
   {
     index: '04',
-    verb: 'Développer',
-    keywords: 'Digital & Entrepreneuriat',
-    text: "Construire des stratégies digitales, des projets structurés et des marques culturelles durables.",
-    to: '/projets',
+    verb: 'Innover',
+    keywords: 'IA · Technologie · Création',
+    text: "Mettre les outils numériques et l'intelligence artificielle au service de la création.",
+    to: '/ia-technologie',
   },
 ]
 

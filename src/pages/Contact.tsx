@@ -16,6 +16,7 @@ import {
   Stat,
 } from '../components/ui'
 import { CONTACT_ROUTES, SITE } from '../data/site'
+import { CANONICAL_IDENTITY, IDENTITY } from '../data/identity'
 import { breadcrumbSchema, localBusinessSchema, personSchema, serviceSchema } from '../lib/schema'
 import { useSeo } from '../lib/seo'
 import { formatAttributionTag } from '../lib/utm-tracker'
@@ -129,9 +130,9 @@ const ROUTE_LABELS: Record<string, string> = Object.fromEntries(
 )
 
 const FORMULA_LABELS: Record<string, string> = {
-  lounge: 'Format Solo Prestige',
-  prestige: 'Format Duo Signature',
-  liveband: 'Format Formation Élargie',
+  lounge: CANONICAL_IDENTITY.liveFormats.solo,
+  prestige: CANONICAL_IDENTITY.liveFormats.duo,
+  liveband: CANONICAL_IDENTITY.liveFormats.ensemble,
 }
 
 const BOOKING_EVENT_TYPES = [
@@ -144,9 +145,9 @@ const BOOKING_EVENT_TYPES = [
 ]
 
 const BOOKING_FORMATS = [
-  'Format Solo Prestige',
-  'Format Duo Signature',
-  'Format Formation Élargie',
+  CANONICAL_IDENTITY.liveFormats.solo,
+  CANONICAL_IDENTITY.liveFormats.duo,
+  CANONICAL_IDENTITY.liveFormats.ensemble,
   'À conseiller selon le lieu et le nombre d’invités',
 ]
 
@@ -163,7 +164,7 @@ const FORMATION_DISCIPLINES = [
   'MAO, prise de son & production musicale',
   'Référentiel Permis de Jouer™ (Paliers N1 à N4)',
   'Conception de curricula & ingénierie pédagogique',
-  'Chant, pulsation & pratique collective (LES ZIKOS®)',
+  `Chant, pulsation & pratique collective (${CANONICAL_IDENTITY.marks.publication})`,
   'IA appliquée à l’enseignement musical',
 ]
 
@@ -412,12 +413,12 @@ export default function Contact() {
       <PageHero
         breadcrumb="Contact"
         eyebrow="Entrer en relation avec Hervé Nanfang"
-        title="Quatre parcours prioritaires, une réponse sur mesure sous 48 h"
+        title={`Quatre parcours prioritaires, une réponse sur mesure sous ${IDENTITY.responseTime}`}
         lead="Sélectionnez votre besoin : le formulaire adapte automatiquement ses questions à votre projet, et le bouton WhatsApp prépare votre message en un clic."
       >
         <div className="grid max-w-3xl grid-cols-2 gap-6 sm:grid-cols-4">
           <Stat value="04" label="Offres prioritaires" />
-          <Stat value="48 h" label="Délai de réponse visé" />
+          <Stat value={IDENTITY.responseTime} label="Délai de réponse visé" />
           <Stat value="FR/EN" label="Langues de travail" />
           <Stat value="CM/INT" label="Yaoundé & International" />
         </div>
@@ -592,7 +593,7 @@ export default function Contact() {
                   Merci {form.name.split(' ')[0]}. Votre demande ({selectedMeta.title}) a bien été reçue.
                 </p>
                 <Body className="mt-4">
-                  Elle est enregistrée et recevra une réponse sous 48 h environ. Pour accélérer les
+                  Elle est enregistrée et recevra une réponse sous {IDENTITY.responseTime}. Pour accélérer les
                   échanges ou partager un document sur mobile, vous pouvez également transmettre ce
                   récapitulatif prérempli en un clic sur WhatsApp.
                 </Body>
@@ -1009,7 +1010,7 @@ export default function Contact() {
                       Précisions sur votre besoin *
                     </label>
                     <span className="font-mono text-[0.65rem] text-gold/80">
-                      Réponse personnalisée sous 48 h
+                      Réponse personnalisée sous {IDENTITY.responseTime}
                     </span>
                   </div>
                   <textarea
@@ -1071,7 +1072,7 @@ export default function Contact() {
                     onChange={(e) => setForm({ ...form, newsletterOptIn: e.target.checked })}
                   />
                   <span>
-                    (Facultatif) Je souhaite également recevoir les carnets de recherche et les actualités de <em>Musicien Augmenté™</em> (désinscription possible à tout moment).
+                    (Facultatif) Je souhaite également recevoir les carnets de recherche et les actualités de {CANONICAL_IDENTITY.marks.augmented} (désinscription possible à tout moment).
                   </span>
                 </label>
 
@@ -1187,7 +1188,7 @@ export default function Contact() {
               <Rule className="opacity-40" />
               <ul className="mt-5 space-y-3 text-sm text-ivory/70">
                 <li>
-                  <strong className="text-ivory">Expérience depuis 2007 :</strong> +440 titres au
+                  <strong className="text-ivory">Expérience depuis 2007 :</strong> {CANONICAL_IDENTITY.counts.repertoire} titres documentés au
                   répertoire Le Pianobariste™, autonomie technique complète (son & clavier de scène).
                 </li>
                 <li>
@@ -1200,7 +1201,7 @@ export default function Contact() {
                 </li>
                 <li>
                   <strong className="text-ivory">Engagement de réponse :</strong> retour structuré
-                  sous 48 h avec proposition adaptée, fiche technique et modalités.
+                  sous {IDENTITY.responseTime} avec proposition adaptée, fiche technique et modalités.
                 </li>
               </ul>
             </Card>

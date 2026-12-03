@@ -3,6 +3,8 @@
  * Quatre piliers : Art, Pédagogie, Technologie, Culture.
  */
 
+import { CANONICAL_IDENTITY } from './identity'
+
 export type Project = {
   title: string
   volume: string
@@ -32,13 +34,13 @@ export const PROJECT_FAMILIES: ProjectFamily[] = [
     intro: 'La scène, le son et la production : le socle de la pratique.',
     projects: [
       {
-        title: 'Le Pianobariste',
+        title: CANONICAL_IDENTITY.marks.pianist,
         volume: 'Piano-Bar Live · depuis 2007',
         description:
           "Un format de piano live qui ne se contente pas d'accompagner une soirée : il installe une atmosphère, une couleur, une mémoire sonore du lieu.",
         synopsis:
-          "Le Pianobariste est le format de piano live conçu par Hervé Nanfang depuis 2007. Avec un répertoire de plus de 440 titres couvrant le jazz, le blues, la bossa nova, la variété francophone, l'afropop et les standards internationaux, il s'adapte à chaque espace et chaque public : hôtels 5 étoiles, lounges diplomatiques, dîners de gala, réceptions privées et événements d'entreprise. La démarche est toujours la même : lire l'énergie du lieu, l'habiter musicalement et repartir en laissant une mémoire sonore.",
-        points: ['Hôtels · Lounges · Événements', 'Répertoire jazz, blues, variété, africain (440+ titres)', 'Live piano · Live mood · Live experience'],
+          `Le Pianobariste est le format de piano live conçu par Hervé Nanfang depuis 2007. Avec un répertoire de ${CANONICAL_IDENTITY.counts.repertoire} titres documentés couvrant le jazz, le blues, la bossa nova, la variété francophone, l'afropop et les standards internationaux, il s'adapte à chaque espace et chaque public : hôtels 5 étoiles, lounges diplomatiques, dîners de gala, réceptions privées et événements d'entreprise. La démarche est toujours la même : lire l'énergie du lieu, l'habiter musicalement et repartir en laissant une mémoire sonore.`,
+        points: ['Hôtels · Lounges · Événements', `${CANONICAL_IDENTITY.counts.repertoire} titres documentés · Jazz, blues, variété, musiques africaines`, 'Live piano · Live mood · Live experience'],
         status: 'Signature',
         discipline: 'Musique live',
       },

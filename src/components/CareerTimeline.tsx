@@ -85,6 +85,26 @@ const TIMELINE_MILESTONES: TimelineMilestone[] = [
     },
   },
   {
+    id: 'm-2017',
+    period: '2017',
+    year: 2017,
+    title: 'Master II en Musicologie',
+    category: 'musicology',
+    categoryLabel: 'Musicologie & Recherche',
+    categoryBadge: 'bg-emerald-500/15 text-emerald-400 border-emerald-500/30',
+    summary: 'INMAAC — Université d’Abomey-Calavi.',
+    description:
+      'Obtention du Master II en Musicologie appliquée aux médias à l’INMAAC, Université d’Abomey-Calavi.',
+    keyMilestones: [
+      'Master II en Musicologie appliquée aux médias',
+      'INMAAC — Université d’Abomey-Calavi',
+    ],
+    relatedLink: {
+      label: 'Consulter l’axe Recherche',
+      to: '/culture-recherche',
+    },
+  },
+  {
     id: 'm-2018',
     period: '2015 – 2018',
     year: 2018,
@@ -128,19 +148,18 @@ const TIMELINE_MILESTONES: TimelineMilestone[] = [
   },
   {
     id: 'm-2022',
-    period: '2022 – 2024',
-    year: 2024,
-    title: 'Enseignement Supérieur (ESAS, ISMA) & Master II Musicologie',
+    period: '2022 – 2026',
+    year: 2026,
+    title: 'Enseignement supérieur & Musicologie appliquée',
     category: 'pedagogy',
     categoryLabel: 'Pédagogie & Recherche',
     categoryBadge: 'bg-purple-500/15 text-purple-400 border-purple-500/30',
     summary: 'Transmission universitaire en MAO, composition et musicologie appliquée aux médias.',
     description:
-      'Enseignant titulaire à l’École Supérieure des Arts du Spectacle (ESAS de Lomé) et intervenant régulier à l’Institut Supérieur des Métiers des Arts (ISMA, Bénin), après des expériences d’enseignement en musicologie à l’Institut des Beaux-Arts de Nkongsamba et en audiofréquence à l’IFCPA/CRTV. En parallèle, il valide son Master II en Musicologie appliquée aux médias à l’Université de Yaoundé I.',
+      'Enseignement à l’École Supérieure des Arts du Spectacle (ESAS de Lomé), à l’Institut Supérieur des Métiers des Arts (ISMA, Bénin), à l’Institut des Beaux-Arts de Nkongsamba et à l’IFCPA/CRTV. Le Master II en Musicologie appliquée aux médias a été obtenu en 2017 à l’INMAAC — Université d’Abomey-Calavi.',
     keyMilestones: [
-      'Titulaire à l’ESAS de Lomé en MAO, composition et musicologie appliquée aux médias visuels',
-      'Enseignement à l’ISMA (Bénin), à l’IBA Nkongsamba et à l’IFCPA / CRTV',
-      'Master II de Musicologie spécialisé en analyse de BO, son et convergence numérique',
+      'Enseignement à l’ESAS de Lomé en MAO, composition et musicologie appliquée aux médias visuels',
+      'Expérience à l’ISMA (Bénin), à l’IBA Nkongsamba et à l’IFCPA / CRTV',
     ],
     relatedLink: {
       label: 'Consulter le cursus Pédagogie',
@@ -157,10 +176,10 @@ const TIMELINE_MILESTONES: TimelineMilestone[] = [
     categoryBadge: 'bg-gold/20 text-gold-2 border-gold/40',
     summary: 'Pionnier de l’IA musicale éthique au service de l’humain et conférences internationales.',
     description:
-      'Hervé Nanfang formalise le concept « Musicien Augmenté™ » : une méthode et un cadre éthique pour intégrer l’intelligence artificielle générative dans le travail quotidien du compositeur, du pédagogue et du producteur. Lancement de 5 conférences magistrales pour universités et institutions.',
+      'Hervé Nanfang formalise le concept « Musicien Augmenté™ » : une méthode et un cadre éthique pour intégrer l’intelligence artificielle générative dans le travail quotidien du compositeur, du pédagogue et du producteur. Développement d’un cycle de 6 conférences pour universités et institutions.',
     keyMilestones: [
       'Publication du Manifeste du Musicien Augmenté™',
-      'Conception du cycle de 5 conférences et masterclasses internationales',
+      'Conception du cycle de 6 conférences et masterclasses',
       'Développement de workflows hybrides IA (synthèse, déchiffrage, assistance d’arrangement)',
       'Déploiement du catalogue d’œuvres et transmission des patrimoines africains augmentés',
     ],
@@ -172,7 +191,7 @@ const TIMELINE_MILESTONES: TimelineMilestone[] = [
 ]
 
 const CATEGORIES: { id: TimelineCategory; label: string }[] = [
-  { id: 'all', label: 'Toutes les étapes (7)' },
+  { id: 'all', label: `Toutes les étapes (${TIMELINE_MILESTONES.length})` },
   { id: 'live', label: 'Scène & Live' },
   { id: 'sound', label: 'Son & Studio' },
   { id: 'pedagogy', label: 'Transmission & Académie' },
@@ -188,10 +207,7 @@ export default function CareerTimeline() {
     selectedCategory === 'all'
       ? TIMELINE_MILESTONES
       : TIMELINE_MILESTONES.filter(
-          (m) =>
-            m.category === selectedCategory ||
-            (selectedCategory === 'musicology' && m.id === 'm-2022') ||
-            (selectedCategory === 'pedagogy' && m.id === 'm-2022')
+          (m) => m.category === selectedCategory
         )
 
   const activeMilestone =

@@ -1,6 +1,7 @@
 import React, { useState } from 'react'
 import { trackLeadConversion } from '../lib/ad-pixels'
 import { hasAnalyticsConsent, trackGA4 } from '../lib/ga4'
+import { CANONICAL_IDENTITY } from '../data/identity'
 import { SITE } from '../data/site'
 
 interface JournalLeadMagnetProps {
@@ -9,7 +10,7 @@ interface JournalLeadMagnetProps {
 }
 
 const INTERESTS = [
-  { id: 'pedagogie', label: 'Pédagogie & Méthode RMA (Permis de Jouer™)' },
+  { id: 'pedagogie', label: 'Pédagogie & méthode A Laiz Academy (Permis de Jouer™)' },
   { id: 'pianobar', label: 'Piano-Bar & Prestations Live' },
   { id: 'studio', label: 'Studio, Son & Acoustique' },
   { id: 'ia_tech', label: 'IA Musicale & Entrepreneuriat' },
@@ -98,7 +99,7 @@ export const JournalLeadMagnet: React.FC<JournalLeadMagnetProps> = ({
   }
 
   const primaryPhone = SITE.phones[0]
-  const whatsappMsg = `Bonjour Hervé, je viens de m'inscrire au Journal Privé (${fullName || 'Musicien'}, ${email || 'email'}) et je souhaite recevoir l'extrait officiel du manuel LES ZIKOS® ainsi que vos prochaines lettres.`
+  const whatsappMsg = `Bonjour Hervé, je viens de m'inscrire au Journal Privé (${fullName || 'Musicien'}, ${email || 'email'}) et je souhaite recevoir ${CANONICAL_IDENTITY.deliverableTitle} ainsi que vos prochaines lettres.`
   const whatsappUrl = `https://wa.me/${primaryPhone.whatsapp}?text=${encodeURIComponent(whatsappMsg)}`
 
   return (
@@ -133,8 +134,8 @@ export const JournalLeadMagnet: React.FC<JournalLeadMagnetProps> = ({
             </h3>
             <p className="mt-3 text-[15px] leading-relaxed text-ivory/70 md:text-base">
               Recevez les analyses stratégiques d'Hervé Nanfang avant leur publication générale, ainsi que{' '}
-              <strong className="text-gold font-medium">l'Extrait Officiel du Manuel LES ZIKOS®</strong>{' '}
-              (Tomes 1 & 2 : Les Fondations du Permis de Jouer™ & Décodage des Grilles).
+              <strong className="text-gold font-medium">{CANONICAL_IDENTITY.deliverableTitle}</strong>{' '}
+              (Les Fondations du Permis de Jouer™ & Décodage des Grilles).
             </p>
 
             <form onSubmit={handleSubmit} className="mt-8 space-y-5">
@@ -227,7 +228,7 @@ export const JournalLeadMagnet: React.FC<JournalLeadMagnetProps> = ({
                   disabled={submitting}
                   className="btn btn-gold shadow-[0_0_20px_rgba(198,161,91,0.25)] hover:shadow-[0_0_30px_rgba(198,161,91,0.45)] disabled:opacity-50"
                 >
-                  {submitting ? 'Validation...' : 'Recevoir l’Extrait Officiel & Rejoindre la Liste'}
+                  {submitting ? 'Validation...' : 'Recevoir l’extrait officiel & rejoindre la liste'}
                 </button>
                 <span className="text-[11px] text-ivory/40">
                   Pas de spam. Désinscription libre en 1 clic à tout moment.
@@ -245,7 +246,7 @@ export const JournalLeadMagnet: React.FC<JournalLeadMagnetProps> = ({
             </h4>
             <p className="mt-3 max-w-2xl text-sm leading-relaxed text-ivory/80">
               Votre demande a été enregistrée avec succès. Vous recevrez très prochainement l’extrait exclusif
-              du manuel <strong>LES ZIKOS®</strong> par courriel ainsi que les futures analyses du Journal.
+              du manuel <strong>LES ZIKOS™</strong> par courriel ainsi que les futures analyses du Journal.
             </p>
 
             <div className="mt-6 flex flex-wrap items-center gap-4">

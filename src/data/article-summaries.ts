@@ -195,7 +195,7 @@ const ARTICLE_SUMMARY_DATA: Omit<ArticleSummary, 'relatedSlugs'>[] = [
     "num": "15",
     "category": "Pédagogie & Formation",
     "title": "Apprendre à accompagner une chanson au clavier : de l’écoute aux premiers accords",
-    "excerpt": "Comment libérer l’apprenti pianiste de la peur de la fausse note grâce à l’analyse aurale, au chiffrage américain vivant et à la méthode du Permis de Jouer™ développée à la Racines Musicales Academy®.",
+    "excerpt": "Comment libérer l’apprenti pianiste de la peur de la fausse note grâce à l’analyse aurale, au chiffrage américain vivant et à la méthode du Permis de Jouer™ développée à A Laiz Academy.",
     "readingTime": "15 min",
     "status": "Publié",
     "linkedConcept": {
@@ -286,7 +286,7 @@ const ARTICLE_SUMMARY_DATA: Omit<ArticleSummary, 'relatedSlugs'>[] = [
     "num": "22",
     "category": "Marque & Stratégie",
     "title": "Construire une identité musicale singulière à l’ère des plateformes de streaming",
-    "excerpt": "Devenir son propre média : analyse stratégique de l’univers créatif A Laiz Ô Pays, de l’importance du site web propriétaire, des relations directes avec son public et de la signature « Créer · Transmettre · Augmenter · Développer ».",
+    "excerpt": "Devenir son propre média : analyse stratégique de l’univers créatif A Laiz Ô Pays, de l’importance du site web propriétaire, des relations directes avec son public et de la signature actualisée « Créer · Comprendre · Transmettre · Innover » (2026).",
     "readingTime": "15 min",
     "status": "Publié",
     "linkedConcept": {

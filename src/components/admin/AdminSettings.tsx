@@ -307,7 +307,7 @@ export const AdminSettingsView: React.FC<AdminSettingsProps> = ({
                     }
                     className="w-full border border-white/20 bg-ink-2 px-3 py-2 text-xs text-ivory focus:border-gold focus:outline-none"
                   >
-                    <option value="rma">🎓 15 Auditions Gratuites Diagnostic RMA (Pédagogie & Élèves)</option>
+                    <option value="rma">🎓 Audition gratuite · 15 min — A Laiz Academy</option>
                     <option value="pianobariste">✨ Le Pianobariste™ — Réservations & Simulateur 2026 (Cocktails & Galas)</option>
                     <option value="custom">✍️ Annonce personnalisée sur mesure</option>
                   </select>

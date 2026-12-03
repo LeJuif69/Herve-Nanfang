@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { hasAnalyticsConsent, trackGA4 } from "../lib/ga4";
+import { CANONICAL_IDENTITY } from "../data/identity";
 import { SITE } from "../data/site";
 
 export default function LeadMagnetForm() {
@@ -7,7 +8,7 @@ export default function LeadMagnetForm() {
   const [name, setName] = useState("");
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
   const whatsappUrl = `https://wa.me/${SITE.phones[0].whatsapp}?text=${encodeURIComponent(
-    "Bonjour Hervé, je souhaite recevoir l’Extrait Officiel du Manuel LES ZIKOS®.",
+    `Bonjour Hervé, je souhaite recevoir ${CANONICAL_IDENTITY.deliverableTitle}.`,
   )}`;
 
   const handleSubmit = async (e: React.FormEvent) => {

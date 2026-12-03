@@ -5,6 +5,7 @@ import {
   CONFERENCE_AUDIENCES,
   INTERVENTION_FORMATS,
 } from '../data/conferences'
+import { CANONICAL_IDENTITY } from '../data/identity'
 
 export default function InterventionSimulator() {
   const [selectedConferenceId, setSelectedConferenceId] = useState<string>(CONFERENCES[0].id)
@@ -58,7 +59,7 @@ ${selectedConference.techRequirements}
 
         <div className="text-right">
           <span className="text-[0.68rem] uppercase tracking-wider text-ivory/50 block">Réactivité</span>
-          <span className="font-mono text-xs font-semibold text-gold">Réponse sous 48 h ouvrées</span>
+          <span className="font-mono text-xs font-semibold text-gold">Réponse sous {CANONICAL_IDENTITY.responseTime}</span>
         </div>
       </div>
 

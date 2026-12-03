@@ -1,7 +1,7 @@
 # Fiche d'identité canonique — Hervé Nanfang / A Laiz Ô Pays
 
 **Version :** 2026-12-03
-**Statut :** Référence interne provisoire fondée sur le document de gouvernance en vigueur.
+**Statut :** Référence interne canonique v2, alignée sur les éléments confirmés.
 **Document maître :** `GOUVERNANCE_MARQUE_HERVE_NANFANG_A_LAIZ_OPAYS.md`
 
 ## Identités
@@ -15,6 +15,10 @@ Définition canonique :
 
 A Laiz Ô Pays ne doit pas être présenté comme une société juridiquement constituée sans validation distincte.
 
+**Signature 2026 :** Créer · Comprendre · Transmettre · Innover.
+
+**Quatre pôles :** Le Pianobariste™ · Le Musicologue · A Laiz Academy · Musicien Augmenté™.
+
 ## Domaine et courriers
 
 - Domaine canonique : `https://hervenanfang.art`
@@ -27,7 +31,7 @@ A Laiz Ô Pays ne doit pas être présenté comme une société juridiquement co
 - A Laiz Academy (anciennement Racines Musicales Academy / RMA)
 - Permis de Jouer™
 - Musicien Augmenté™
-- Les Zikos™ / LES ZIKOS® uniquement si l'enregistrement OAPI est vérifiable
+- LES ZIKOS™ (utiliser ® uniquement si l'enregistrement OAPI est vérifiable)
 - Tswefap
 
 Les anciennes appellations ne sont utilisées qu'en mention historique.
@@ -51,9 +55,7 @@ Lounge, gala, mariage et réception sont des contextes d'emploi, pas des noms de
 
 Ne pas publier de compteur du Journal sans vérifier l'inventaire réel.
 
-## Diplômes
-
-Valeurs à confirmer sur les diplômes avant publication :
+## Diplômes confirmés
 
 - Master II : Musicologie appliquée aux médias, INMAAC — Université d’Abomey-Calavi, 2017.
 - Licence : Arts et Management culturel, Université de Dschang, 2013.

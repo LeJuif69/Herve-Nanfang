@@ -2,6 +2,8 @@
  * Univers musical — contenus de la page MUSIQUE & LE PIANOBARISTE™
  */
 
+import { CANONICAL_IDENTITY } from './identity'
+
 export type MusicSection = {
   title: string
   text: string
@@ -36,7 +38,7 @@ export const STAGE_FORMATS: StageFormat[] = [
   {
     id: 'solo-prestige',
     num: '01',
-    title: 'Format Solo Prestige',
+    title: CANONICAL_IDENTITY.liveFormats.solo,
     subtitle: 'Piano Solo & Ambiance Feutrée',
     audience: 'Palaces, lounges d’hôtels, dîners de gala diplomatiques, vernissages.',
     description:
@@ -50,7 +52,7 @@ export const STAGE_FORMATS: StageFormat[] = [
   {
     id: 'duo-signature',
     num: '02',
-    title: 'Format Duo Signature',
+    title: CANONICAL_IDENTITY.liveFormats.duo,
     subtitle: 'Piano & Voix — Hervé & Flavie',
     audience: 'Cocktails de mariage, soirées corporate d’exception, réceptions privées.',
     description:
@@ -64,7 +66,7 @@ export const STAGE_FORMATS: StageFormat[] = [
   {
     id: 'live-band',
     num: '03',
-    title: 'Format Formation Élargie',
+    title: CANONICAL_IDENTITY.liveFormats.ensemble,
     subtitle: 'Live Band — Trio / Quartet',
     audience: 'Grandes célébrations, soirées de clôture, shows privés, festivals.',
     description:
@@ -369,7 +371,7 @@ export const PRESTIGE_VENUES: PrestigeVenue[] = [
 export const BOOKING_FRAMEWORK = {
   delays: [
     { label: "Délai de réservation conseillé", value: "2 à 4 semaines (hôtellerie / réceptions) · 1 à 2 mois (mariages & galas)" },
-    { label: "Réponse & Devis", value: "Sous 48 heures ouvrées avec proposition technique chiffrée" },
+    { label: "Réponse & Devis", value: `Sous ${CANONICAL_IDENTITY.responseTime} avec proposition technique chiffrée` },
     { label: "Installation & Balance", value: "Arrivée et réglages discrets 2 h avant l’accueil des invités" },
     { label: "Cadre contractuel", value: "Contrat de prestation artistique ou bon de commande institutionnel" },
   ],
@@ -382,7 +384,7 @@ export const BOOKING_FRAMEWORK = {
     "Claviers arrangeurs professionnels Yamaha PSR-SX600 & Yamaha PSR-SX920",
     "Piano à queue de concert mis à disposition sur demande et étude logistique",
     "Système de sonorisation de proximité autonome (jauges jusqu’à 200 personnes)",
-    "Répertoire de plus de 440 titres personnalisable en amont selon votre événement",
+    `Répertoire de ${CANONICAL_IDENTITY.counts.repertoire} titres documentés et personnalisable en amont selon votre événement`,
     "Autonomie technique complète et respect scrupuleux du protocole événementiel",
   ],
 }

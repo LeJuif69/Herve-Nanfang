@@ -6,6 +6,8 @@
  * (palaces, réceptions diplomatiques, galas de prestige, mariages et concerts privés).
  */
 
+import { CANONICAL_IDENTITY } from './identity'
+
 export interface RepertoireSong {
   id: string
   title: string
@@ -559,4 +561,4 @@ export const REPERTOIRE_CATEGORIES: RepertoireCategory[] = [
 ]
 
 export const ALL_REPERTOIRE_SONGS: RepertoireSong[] = REPERTOIRE_CATEGORIES.flatMap((c) => c.songs)
-export const REPERTOIRE_TOTAL_COUNT = 441
+export const REPERTOIRE_TOTAL_COUNT = CANONICAL_IDENTITY.counts.repertoire

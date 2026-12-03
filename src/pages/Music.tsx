@@ -34,6 +34,7 @@ import {
 } from '../data/music'
 import { AUDIO_PLAYLIST, type AudioTrack } from '../data/audio'
 import { ARTICLE_SUMMARIES } from '../data/article-summaries'
+import { CANONICAL_IDENTITY, IDENTITY } from '../data/identity'
 import { useAudio } from '../lib/audio-context'
 import { breadcrumbSchema, creativeWorkSchema, eventSchema, musicGroupSchema, personSchema, serviceSchema } from '../lib/schema'
 import { useSeo } from '../lib/seo'
@@ -70,7 +71,7 @@ export default function Music() {
   useSeo({
     title: 'Le Pianobariste™ — Pianiste Live & Piano-Bar au Cameroun | Hervé Nanfang',
     description:
-      'Le Pianobariste™ (Hervé Nanfang) : pianiste-chanteur live au Cameroun. Piano-bar, jazz lounge, réceptions et mariages. 440+ titres en solo, duo ou band.',
+      `Le Pianobariste™ (Hervé Nanfang) : pianiste-chanteur live au Cameroun. Piano-bar, jazz lounge, réceptions et mariages. ${CANONICAL_IDENTITY.counts.repertoire} titres documentés en solo, duo ou band.`,
     path: '/musique',
     jsonLd: [
       personSchema,
@@ -126,7 +127,7 @@ export default function Music() {
       >
         <div className="grid max-w-3xl grid-cols-2 gap-6 sm:grid-cols-4">
           <Stat value="2007" label="Piano-bar live" />
-          <Stat value="440+" label="Titres au répertoire" />
+          <Stat value={String(CANONICAL_IDENTITY.counts.repertoire)} label="Titres documentés au répertoire" />
           <Stat value="10" label="Univers musicaux" />
           <Stat value="03" label="Formats de scène" />
         </div>
@@ -299,9 +300,16 @@ export default function Music() {
                           </span>
                         )}
                       </div>
-                      <span className="rounded border border-white/10 bg-ink px-2 py-0.5 text-[0.62rem] uppercase tracking-wider text-ivory/60">
-                        {track.category}
-                      </span>
+                      <div className="flex flex-wrap gap-2">
+                        <span className="rounded border border-white/10 bg-ink px-2 py-0.5 text-[0.62rem] uppercase tracking-wider text-ivory/60">
+                          {track.category}
+                        </span>
+                        {track.status === 'acoustic_demo' && !track.src && (
+                          <span className="rounded border border-gold/20 bg-gold/5 px-2 py-0.5 text-[0.62rem] uppercase tracking-wider text-gold/80">
+                            Illustration sonore générée
+                          </span>
+                        )}
+                      </div>
                     </div>
 
                     <h3 className="mt-4 font-display text-2xl text-ivory transition-colors group-hover:text-gold-2">
@@ -362,7 +370,11 @@ export default function Music() {
                       </div>
 
                       <span className="text-xs font-semibold uppercase tracking-wider text-ivory/80 group-hover:text-gold">
-                        {isThisTrackPlaying ? 'Lecture en cours…' : 'Écouter l’extrait de scène'}
+                        {isThisTrackPlaying
+                          ? 'Lecture en cours…'
+                          : track.status === 'acoustic_demo' && !track.src
+                            ? 'Écouter la démonstration sonore'
+                            : 'Écouter l’extrait de scène'}
                       </span>
                     </div>
 
@@ -392,10 +404,10 @@ export default function Music() {
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
               <div className="max-w-2xl">
                 <span className="font-mono text-[0.65rem] uppercase tracking-wider text-gold">
-                  Précision acoustique & Expérience en direct
+                  Précision acoustique & illustration sonore
                 </span>
                 <h4 className="mt-1 font-display text-xl text-ivory">
-                  Clavier de concert 88 touches & Restitution temps réel
+                  Démonstrations harmoniques & restitution temps réel
                 </h4>
                 <p className="mt-2 text-xs leading-relaxed text-ivory/70">
                   Ces démonstrations sonores Web Audio rendent les progressions harmoniques et les ambiances explorables.
@@ -527,7 +539,7 @@ export default function Music() {
                     </span>
                     <h4 className="mt-2 font-display text-xl text-ivory">Élégance acoustique et présence feutrée</h4>
                     <p className="mt-2 text-xs leading-relaxed text-ivory/70">
-                      Piano solo intimiste. Plus de 440 titres : piano-bar, variété internationale, chanson française, musiques africaines, gospel et ambiances lounge.
+                      Piano solo intimiste. {CANONICAL_IDENTITY.counts.repertoire} titres documentés : piano-bar, variété internationale, chanson française, musiques africaines, gospel et ambiances lounge.
                       Garantie acoustique : volume modéré permettant à vos invités d'échanger sans forcer la voix.
                     </p>
                   </div>
@@ -600,7 +612,7 @@ export default function Music() {
               {/* Délais & Réactivité */}
               <div className="rounded border border-white/10 bg-ink-2/60 p-5">
                 <span className="font-mono text-[0.65rem] uppercase tracking-widest text-gold">02 · Délais & Process</span>
-                <h4 className="mt-1 font-display text-base text-ivory">Planning & Devis sous 48 h</h4>
+                <h4 className="mt-1 font-display text-base text-ivory">Planning & Devis sous {IDENTITY.responseTime}</h4>
                 <div className="mt-3 space-y-2.5">
                   {BOOKING_FRAMEWORK.delays.map((d) => (
                     <div key={d.label} className="border-b border-white/5 pb-1.5 last:border-b-0">
@@ -717,7 +729,7 @@ export default function Music() {
           <Reveal>
             <ChapterMark num="04" label="Répertoire vivant" />
             <Display size="md" className="mt-7">
-              Dix univers stylistiques, plus de 440 œuvres maîtrisées
+              Dix univers stylistiques, {CANONICAL_IDENTITY.counts.repertoire} titres documentés
             </Display>
             <Lead className="mt-6 max-w-xl">
               La polyvalence n’est pas un défaut de spécialisation : c’est la noblesse du live.

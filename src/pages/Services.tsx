@@ -16,6 +16,7 @@ import {
   Tag,
 } from '../components/ui'
 import { ARTICLE_SUMMARIES } from '../data/article-summaries'
+import { CANONICAL_IDENTITY, IDENTITY } from '../data/identity'
 import { SERVICE_COMMITMENTS, SERVICE_OFFERINGS } from '../data/services'
 import { SITE } from '../data/site'
 import { breadcrumbSchema, personSchema, serviceSchema } from '../lib/schema'
@@ -95,7 +96,7 @@ export default function Services() {
         <div className="grid max-w-3xl grid-cols-2 gap-6 sm:grid-cols-4">
           <Stat value="05" label="Familles de services" />
           <Stat value="2007" label="Piano live depuis" />
-          <Stat value="440+" label="Titres répertoire" />
+          <Stat value={String(CANONICAL_IDENTITY.counts.repertoire)} label="Titres documentés" />
           <Stat value="Sur devis" label="Tarification" />
         </div>
       </PageHero>
@@ -233,7 +234,7 @@ export default function Services() {
             Une commande claire vaut mieux qu'un long briefing vague.
           </Display>
           <Lead className="mt-5 max-w-3xl">
-            Chaque prestation commence par une conversation directe. Le devis arrive dans les 48 heures.
+            Chaque prestation commence par une conversation directe. Le devis arrive sous {IDENTITY.responseTime}.
           </Lead>
         </Reveal>
 
@@ -258,7 +259,7 @@ export default function Services() {
                 <h3 className="mt-1 font-display text-xl md:text-2xl text-ivory">Repères d’intervention, durées & délais</h3>
               </div>
               <span className="font-mono text-xs uppercase tracking-wider text-gold bg-ink/60 border border-gold/30 px-3 py-1">
-                Devis garanti sous 48 h
+                Devis garanti sous {IDENTITY.responseTime}
               </span>
             </div>
             <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4 text-xs">

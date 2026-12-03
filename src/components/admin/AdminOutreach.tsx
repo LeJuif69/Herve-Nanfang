@@ -149,7 +149,7 @@ export const AdminOutreach: React.FC<AdminOutreachProps> = ({ showToast }) => {
 
 Trop souvent, la pratique musicale reste cantonnée aux automatismes d'oreille ou à des approches théoriques déconnectées de la richesse de nos patrimoines (Makossa, Mangambeu, Bikutsi, Highlife, Jazz...).
 
-À travers la Racines Musicales Academy® (RMA) et la méthode Le Permis de Jouer™, nous proposons des séances d'évaluation et de diagnostic d'orientation sur candidature pour :
+À travers A Laiz Academy et la méthode Le Permis de Jouer™, nous proposons des séances d'évaluation et de diagnostic d'orientation sur candidature pour :
 ✔️ Analyser votre aisance au clavier et votre compréhension harmonique.
 ✔️ Identifier précisément vos points de blocage technique et rythmique.
 ✔️ Vous orienter vers un parcours structuré adapté à vos ambitions artistiques.

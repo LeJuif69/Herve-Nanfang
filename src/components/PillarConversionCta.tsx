@@ -1,5 +1,6 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
+import { CANONICAL_IDENTITY } from '../data/identity'
 import { SITE } from '../data/site'
 
 interface PillarConversionCtaProps {
@@ -34,7 +35,7 @@ export const PillarConversionCta: React.FC<PillarConversionCtaProps> = ({
       badge: 'PRESTATION LIVE & ÉVÉNEMENTIEL DE PRESTIGE',
       title: 'Réserver Hervé Nanfang en Piano-Bar, Gala ou Mariage',
       description:
-        'Un répertoire de plus de 300 standards du jazz, de la chanson internationale et de l’afro-soul revisités avec une élégance feutrée. Une performance acoustique vivante, subtile et calibrée pour sublimer votre soirée.',
+        `Un répertoire de ${CANONICAL_IDENTITY.counts.repertoire} titres documentés — jazz, chanson internationale et musiques africaines — revisités avec une élégance feutrée. Une performance acoustique vivante, subtile et calibrée pour sublimer votre soirée.`,
       primaryLabel: 'Demander un devis & vérifier les disponibilités',
       primaryTo: '/reservation?type=booking',
       secondaryLabel: 'Découvrir le répertoire live',
@@ -51,7 +52,7 @@ export const PillarConversionCta: React.FC<PillarConversionCtaProps> = ({
       badge: 'MÉTHODE OFFICIELLE & ACADÉMIE',
       title: 'Postuler aux Auditions de A Laiz Academy',
       description:
-        'Comprenez enfin ce que vous jouez grâce au référentiel du Permis de Jouer™. Rejoignez les promotions d’élèves d’A Laiz Academy et découvrez les manuels officiels LES ZIKOS®.',
+        `Comprenez enfin ce que vous jouez grâce au référentiel du ${CANONICAL_IDENTITY.marks.method}. Rejoignez les promotions d’élèves d’A Laiz Academy et découvrez le manuel ${CANONICAL_IDENTITY.marks.publication}.`,
       primaryLabel: 'Découvrir la méthode & les cursus',
       primaryTo: '/pedagogie',
       secondaryLabel: 'Candidater aux auditions',

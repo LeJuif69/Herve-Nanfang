@@ -19,6 +19,7 @@ import {
 } from '../data/conferences'
 import { BOOKING_FRAMEWORK, PRESTIGE_VENUES, STAGE_FORMATS } from '../data/music'
 import { SITE } from '../data/site'
+import { CANONICAL_IDENTITY, IDENTITY } from '../data/identity'
 import { breadcrumbSchema, personSchema, serviceSchema } from '../lib/schema'
 import { useSeo } from '../lib/seo'
 import { formatAttributionTag } from '../lib/utm-tracker'
@@ -55,7 +56,7 @@ const RESERVATION_TRACKS: TrackMeta[] = [
     shortLabel: 'Prestation live',
     summary:
       'Piano-bar hôtelier, dîner diplomatique, gala corporate ou cérémonie privée (Solo, Duo piano-voix ou Live Band).',
-    deliverableHint: 'Proposition de répertoire sur mesure (+440 titres) & devis chiffré sous 48 h ouvrées.',
+    deliverableHint: `Proposition de répertoire sur mesure (${CANONICAL_IDENTITY.counts.repertoire} titres documentés) & devis chiffré sous ${IDENTITY.responseTime}.`,
     exploreTo: '/musique#pianobariste',
     exploreLabel: 'Voir les formules & le répertoire',
     whatsappIntro:
@@ -68,7 +69,7 @@ const RESERVATION_TRACKS: TrackMeta[] = [
     title: 'Organiser une formation ou un cursus',
     shortLabel: 'Formation',
     summary:
-      'Cursus individuel (Permis de Jouer™ N1–N4), atelier LES ZIKOS® ou programme institutionnel / entreprise.',
+      `Cursus individuel (Permis de Jouer™ N1–N4), atelier ${CANONICAL_IDENTITY.marks.publication} ou programme institutionnel / entreprise.`,
     deliverableHint: 'Cadrage pédagogique adapté au public (individuel, école, université ou équipe).',
     exploreTo: '/rma#candidature-audition',
     exploreLabel: 'Découvrir A Laiz Academy',
@@ -83,7 +84,7 @@ const RESERVATION_TRACKS: TrackMeta[] = [
     shortLabel: 'Conférence',
     summary:
       'Intervention sur Le Musicien Augmenté™, l’IA musicale, la pédagogie ou la musicologie avec démonstration au piano.',
-    deliverableHint: 'Programme détaillé, fiche technique salle et conditions d’intervention transmis sous 48 h.',
+    deliverableHint: `Programme détaillé, fiche technique salle et conditions d’intervention transmis sous ${IDENTITY.responseTime}.`,
     exploreTo: '/conferences',
     exploreLabel: 'Consulter les 6 conférences',
     whatsappIntro:
@@ -358,7 +359,7 @@ export default function Reservation() {
             Réserver une <span className="italic text-gold">intervention</span> ou un format
           </>
         }
-        lead="Sélectionnez le domaine concerné, précisez votre date et votre contexte : recevez une réponse structurée et chiffrée sous 48 heures ouvrées."
+        lead={`Sélectionnez le domaine concerné, précisez votre date et votre contexte : recevez une réponse structurée et chiffrée sous ${IDENTITY.responseTime}.`}
       >
         <p className="mt-6 text-xs leading-relaxed text-ivory/65">
           Besoin presse, partenariat éditorial ou dossier EPK ? Utilisez la{' '}
@@ -451,7 +452,7 @@ export default function Reservation() {
                   Votre demande de {currentTrackMeta.shortLabel.toLowerCase()} est bien transmise.
                 </h3>
                 <p className="mt-4 text-sm leading-relaxed text-ivory/75">
-                  Merci {form.name}. Votre demande est enregistrée avec son cadrage complet. Vous recevrez une réponse personnalisée sous 48 heures ouvrées à l’adresse{' '}
+                  Merci {form.name}. Votre demande est enregistrée avec son cadrage complet. Vous recevrez une réponse personnalisée sous {IDENTITY.responseTime} à l’adresse{' '}
                   <strong className="text-ivory">{form.email}</strong>.
                 </p>
 
@@ -594,7 +595,7 @@ export default function Reservation() {
                       >
                         <option>Piano & Harmonie appliquée</option>
                         <option>Chant, Technique vocale & Interprétation</option>
-                        <option>Formation musicale (LES ZIKOS®) & Oreille</option>
+                        <option>Formation musicale (LES ZIKOS™) & Oreille</option>
                         <option>MAO, Sonorisation & Musicien Augmenté™</option>
                         <option>Parcours multi-disciplinaire sur mesure</option>
                       </select>
@@ -831,7 +832,7 @@ export default function Reservation() {
                       className="mt-0.5 h-3.5 w-3.5 accent-gold"
                     />
                     <span>
-                      (Facultatif) Je souhaite également recevoir les carnets de recherche et les actualités de <em>Musicien Augmenté™</em> (désinscription possible à tout moment).
+                      (Facultatif) Je souhaite également recevoir les carnets de recherche et les actualités de {CANONICAL_IDENTITY.marks.augmented} (désinscription possible à tout moment).
                     </span>
                   </label>
                 </div>
