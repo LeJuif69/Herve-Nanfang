@@ -51,8 +51,8 @@ export const SERVICE_OFFERINGS: ServiceOffering[] = [
       {
         label: "Session Lounge",
         subtitle: "Ambiance feutrée · réception · cocktail",
-        duration: "1h30 à 2h",
-        price: "Sur devis (sous 48h)",
+        duration: "1 h 30 à 2 h",
+        price: "Sur devis (sous 48 h)",
         features: [
           "Claviers arrangeurs autonomes Yamaha PSR-SX600 & PSR-SX920",
           "Piano à queue de concert sur demande (acheminement & accordage)",
@@ -65,7 +65,7 @@ export const SERVICE_OFFERINGS: ServiceOffering[] = [
         label: "Soirée Prestige",
         subtitle: "Dîner / Gala / Réception diplomatique",
         duration: "3 à 4 h",
-        price: "Sur devis (sous 48h)",
+        price: "Sur devis (sous 48 h)",
         highlight: true,
         features: [
           "Piano live continu avec pauses concertées",
@@ -91,7 +91,7 @@ export const SERVICE_OFFERINGS: ServiceOffering[] = [
       },
     ],
     conditions: [
-      "Devis personnalisé et chiffré sous 48h ouvrées selon lieu, durée et format.",
+      "Devis personnalisé et chiffré sous 48 h ouvrées selon lieu, durée et format.",
       "Déplacements : Yaoundé (local), Cameroun entier (Douala, Kribi, etc.), Afrique centrale et international.",
       "Claviers fournis : Yamaha PSR-SX600 & Yamaha PSR-SX920 (Piano à queue de concert sur demande).",
       "Sonorisation autonome de proximité incluse pour jauges jusqu'à 200 personnes.",
@@ -152,7 +152,7 @@ export const SERVICE_OFFERINGS: ServiceOffering[] = [
     ],
     conditions: [
       "Acompte de 50 % à la commande, solde à la livraison finale.",
-      "Droits d'auteur restent propriété de l'artiste commanditaire (cession totale sur demande).",
+      "Cession des droits patrimoniaux sur demande ; les droits moraux de l'auteur demeurent réservés.",
       "Délai de livraison indicatif : 1 à 3 semaines selon complexité.",
       "Les sessions de révision supplémentaires au-delà de 2 cycles sont facturées au temps.",
     ],

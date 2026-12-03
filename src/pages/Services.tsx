@@ -258,13 +258,13 @@ export default function Services() {
                 <h3 className="mt-1 font-display text-xl md:text-2xl text-ivory">Repères d’intervention, durées & délais</h3>
               </div>
               <span className="font-mono text-xs uppercase tracking-wider text-gold bg-ink/60 border border-gold/30 px-3 py-1">
-                Devis garanti sous 48h
+                Devis garanti sous 48 h
               </span>
             </div>
             <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4 text-xs">
               <div>
                 <p className="font-mono text-[0.65rem] uppercase tracking-wider text-gold/80">Formats live & scène</p>
-                <p className="mt-1 text-ivory/70 leading-relaxed">Solo piano, Duo piano-voix, Trio acoustique, Live band complet. Durées types : 1h30, 2h30, 4h avec pauses protocolaires.</p>
+                <p className="mt-1 text-ivory/70 leading-relaxed">Solo piano, Duo piano-voix, Trio acoustique, Live band complet. Durées types : 1 h 30, 2 h 30, 4 h avec pauses protocolaires.</p>
               </div>
               <div>
                 <p className="font-mono text-[0.65rem] uppercase tracking-wider text-gold/80">Équipement scénique</p>
@@ -346,10 +346,10 @@ export default function Services() {
                 Pour un besoin précis : formation, conférence, live ou production.
               </p>
               <a
-                href={`mailto:${SITE.emailRma}`}
+                href={`mailto:${SITE.emailContact}`}
                 className="mt-6 inline-block text-sm text-gold hover:text-gold-2 transition-colors"
               >
-                {SITE.emailRma}
+                {SITE.emailContact}
               </a>
               <div className="mt-6">
                 <ArrowLink to="/reservation?type=formation">Ouvrir le configurateur de réservation</ArrowLink>

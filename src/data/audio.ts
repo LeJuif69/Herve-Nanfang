@@ -28,7 +28,7 @@ export interface AudioTrack {
 export const AUDIO_PLAYLIST: AudioTrack[] = [
   {
     id: 'pianobariste-live',
-    title: 'Le Pianobariste — Session Live Lounge & Standards',
+    title: 'Le Pianobariste — Ambiance lounge & standards',
     category: 'Piano-bar & Standards Jazz',
     duration: 185,
     src: '',
@@ -37,7 +37,7 @@ export const AUDIO_PLAYLIST: AudioTrack[] = [
     expectedFile: 'pianobariste-live.mp3',
     tempo: '72 BPM',
     mood: 'Feutré, intimiste & élégant',
-    sceneContext: 'Extrait capté en direct lors d’un dîner diplomatique de prestige — ambiance acoustique feutrée.',
+    sceneContext: 'Progressions harmoniques dans une ambiance acoustique feutrée.',
     instruments: ['Piano de concert 88 touches', 'Pédale douce', 'Ambiance lounge'],
   },
   {
@@ -51,7 +51,7 @@ export const AUDIO_PLAYLIST: AudioTrack[] = [
     expectedFile: 'duo-acoustique.mp3',
     tempo: '76 BPM',
     mood: 'Chaleureux, expressif & complice',
-    sceneContext: 'Captation live en duo — symbiose harmonique, nuances dynamiques et émotion brute.',
+    sceneContext: 'Dialogue piano-voix, nuances dynamiques et ambiance chaleureuse.',
     instruments: ['Piano acoustique', 'Voix lead', 'Harmonies vocales'],
   },
   {
@@ -65,7 +65,7 @@ export const AUDIO_PLAYLIST: AudioTrack[] = [
     expectedFile: 'afro-jazz-makossa.mp3',
     tempo: '112 BPM',
     mood: 'Solaire, syncopé & percussif',
-    sceneContext: 'Session trio avec section rythmique — exploration des polyrythmies côtières camerounaises.',
+    sceneContext: 'Exploration des polyrythmies côtières camerounaises et du groove afro-jazz.',
     instruments: ['Piano percussif', 'Basse syncopée', 'Percussions traditionnelles'],
   },
   {
@@ -93,7 +93,7 @@ export const AUDIO_PLAYLIST: AudioTrack[] = [
     expectedFile: 'mao-sound-design.mp3',
     tempo: '90 BPM',
     mood: 'Précis, immersif & haute fidélité',
-    sceneContext: 'Prise de son studio et mixage dynamique avec restitution panoramique.',
+    sceneContext: 'Textures sonores et restitution panoramique.',
     instruments: ['Claviers de scène', 'Traitements analogiques', 'Spatialisation stéréo'],
   },
   {

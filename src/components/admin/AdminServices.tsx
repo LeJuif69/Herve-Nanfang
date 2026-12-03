@@ -31,7 +31,7 @@ const EMPTY_TALK: AdminTalk = {
   title: '',
   pitch: '',
   audience: 'Écoles de musique, universités et institutions',
-  formats: ['Conférence 45 min', 'Masterclass 2h'],
+  formats: ['Conférence 45 min', 'Masterclass 2 h'],
   status: 'Publié',
   updatedAt: '',
 }

@@ -134,6 +134,14 @@ export default function Conferences() {
                         </li>
                       ))}
                     </ul>
+                    {c.id === 'musicien-marque' && (
+                      <Link
+                        to="/services#strategie-digitale"
+                        className="mt-3 inline-block text-xs font-semibold text-gold underline underline-offset-4 hover:text-gold-2"
+                      >
+                        Consulter l’offre Conseil & Stratégie de marque culturelle
+                      </Link>
+                    )}
                   </div>
 
                   {/* Régie technique */}

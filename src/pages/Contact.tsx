@@ -129,9 +129,9 @@ const ROUTE_LABELS: Record<string, string> = Object.fromEntries(
 )
 
 const FORMULA_LABELS: Record<string, string> = {
-  lounge: 'Formule Solo — Piano & Voix (Lounge / Réception)',
-  prestige: 'Formule Duo — Piano & Chant (Prestige)',
-  liveband: 'Formule Live Band — Orchestre complet',
+  lounge: 'Format Solo Prestige',
+  prestige: 'Format Duo Signature',
+  liveband: 'Format Formation Élargie',
 }
 
 const BOOKING_EVENT_TYPES = [
@@ -144,9 +144,9 @@ const BOOKING_EVENT_TYPES = [
 ]
 
 const BOOKING_FORMATS = [
-  'Formule Solo — Piano & Voix (Lounge / Réception)',
-  'Formule Duo — Piano & Chant (Prestige)',
-  'Formule Live Band — Orchestre complet',
+  'Format Solo Prestige',
+  'Format Duo Signature',
+  'Format Formation Élargie',
   'À conseiller selon le lieu et le nombre d’invités',
 ]
 
@@ -417,7 +417,7 @@ export default function Contact() {
       >
         <div className="grid max-w-3xl grid-cols-2 gap-6 sm:grid-cols-4">
           <Stat value="04" label="Offres prioritaires" />
-          <Stat value="48h" label="Délai de réponse visé" />
+          <Stat value="48 h" label="Délai de réponse visé" />
           <Stat value="FR/EN" label="Langues de travail" />
           <Stat value="CM/INT" label="Yaoundé & International" />
         </div>
@@ -1071,7 +1071,7 @@ export default function Contact() {
                     onChange={(e) => setForm({ ...form, newsletterOptIn: e.target.checked })}
                   />
                   <span>
-                    (Facultatif) Je souhaite également recevoir les carnets de recherche, analyses et actualités du <em>Musicien Augmenté™</em> (désinscription possible à tout moment).
+                    (Facultatif) Je souhaite également recevoir les carnets de recherche et les actualités de <em>Musicien Augmenté™</em> (désinscription possible à tout moment).
                   </span>
                 </label>
 

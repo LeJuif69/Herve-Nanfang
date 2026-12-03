@@ -441,14 +441,14 @@ export default function RMA() {
                 <div className="md:col-span-4 relative min-h-[220px] overflow-hidden bg-ink-2">
                   <img
                     src="/images/cours-isma-synthese-1241.webp"
-                    alt="15 Sessions d’Audition & Diagnostic Gratuit — A Laiz Academy"
+                    alt="Audition gratuite de 15 minutes — A Laiz Academy"
                     className="h-full w-full object-cover object-center"
                     loading="lazy"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-ink via-transparent to-transparent md:bg-gradient-to-r md:from-transparent md:to-ink" />
                   <div className="absolute bottom-3 left-3 z-10">
                     <span className="rounded border border-gold/40 bg-ink/85 px-2.5 py-1 text-[0.62rem] font-mono text-gold uppercase tracking-wider backdrop-blur-sm">
-                      ✦ 15 Auditions Gratuites
+                      Audition gratuite · 15 min offertes
                     </span>
                   </div>
                 </div>

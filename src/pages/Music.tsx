@@ -398,9 +398,8 @@ export default function Music() {
                   Clavier de concert 88 touches & Restitution temps réel
                 </h4>
                 <p className="mt-2 text-xs leading-relaxed text-ivory/70">
-                  En studio comme sur scène, chaque extrait reflète l’exigence acoustique d'Hervé Nanfang :
-                  toucher lourd à marteaux, harmonisation subtile et diffusion sans distorsion.
-                  Le lecteur intègre une synthèse interactive Web Audio garantissant l'écoute immédiate des progressions harmoniques.
+                  Ces démonstrations sonores Web Audio rendent les progressions harmoniques et les ambiances explorables.
+                  Elles sont générées en temps réel et ne constituent pas des captations de prestations.
                 </p>
               </div>
 
@@ -601,7 +600,7 @@ export default function Music() {
               {/* Délais & Réactivité */}
               <div className="rounded border border-white/10 bg-ink-2/60 p-5">
                 <span className="font-mono text-[0.65rem] uppercase tracking-widest text-gold">02 · Délais & Process</span>
-                <h4 className="mt-1 font-display text-base text-ivory">Planning & Devis sous 48h</h4>
+                <h4 className="mt-1 font-display text-base text-ivory">Planning & Devis sous 48 h</h4>
                 <div className="mt-3 space-y-2.5">
                   {BOOKING_FRAMEWORK.delays.map((d) => (
                     <div key={d.label} className="border-b border-white/5 pb-1.5 last:border-b-0">

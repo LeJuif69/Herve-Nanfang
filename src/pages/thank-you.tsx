@@ -12,8 +12,8 @@ export default function ThankYou() {
       {
         '@context': 'https://schema.org',
         '@type': 'WebPage',
-        name: 'Confirmation inscription Lead Magnet',
-        description: 'Téléchargez immédiatement le guide après votre inscription.',
+        name: 'Confirmation d’inscription aux Carnets privés',
+        description: 'Accédez immédiatement au livrable réservé aux abonnés.',
       },
     ],
   })

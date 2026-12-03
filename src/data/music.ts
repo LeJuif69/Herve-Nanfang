@@ -370,7 +370,7 @@ export const BOOKING_FRAMEWORK = {
   delays: [
     { label: "Délai de réservation conseillé", value: "2 à 4 semaines (hôtellerie / réceptions) · 1 à 2 mois (mariages & galas)" },
     { label: "Réponse & Devis", value: "Sous 48 heures ouvrées avec proposition technique chiffrée" },
-    { label: "Installation & Balance", value: "Arrivée et réglages discrets 2h avant l’accueil des invités" },
+    { label: "Installation & Balance", value: "Arrivée et réglages discrets 2 h avant l’accueil des invités" },
     { label: "Cadre contractuel", value: "Contrat de prestation artistique ou bon de commande institutionnel" },
   ],
   zones: [

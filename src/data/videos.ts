@@ -143,7 +143,7 @@ export const videos: Video[] = [
   },
   {
     "id": "pyromane-ferre-gola",
-    "title": "Pyromane — Ferre Gola | Cover live par Hervé Nanfang",
+    "title": "Pyromane — Ferre Gola · Reprise live par Hervé Nanfang",
     "slug": "pyromane-ferre-gola",
     "youtubeId": "31YI4NAD5hw",
     "category": "Concerts",

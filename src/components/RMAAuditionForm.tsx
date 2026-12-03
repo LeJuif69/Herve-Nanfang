@@ -120,7 +120,7 @@ ${musicalGoals || 'Non renseigné'}
           <h4 className="font-display text-2xl text-ivory">Candidature enregistrée avec succès !</h4>
           <p className="text-xs text-ivory/75 max-w-lg mx-auto leading-relaxed">
             Merci <strong>{fullName}</strong>. Votre demande pour le cursus{' '}
-            <strong className="text-gold">{discipline}</strong> a bien été transmise à l'équipe pédagogique de A Laiz Academy. Vous serez contacté sous 48h pour fixer la date de votre audition diagnostique.
+            <strong className="text-gold">{discipline}</strong> a bien été transmise à l'équipe pédagogique de A Laiz Academy. Vous serez contacté sous 48 h pour fixer la date de votre audition diagnostique.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-3 pt-4">
@@ -222,7 +222,7 @@ ${musicalGoals || 'Non renseigné'}
               className="w-full rounded-xl border border-white/15 bg-ink px-4 py-3 text-sm text-ivory focus:border-gold focus:outline-none focus:ring-1 focus:ring-gold"
             >
               <option value="Cours individuel régulier (Studio A Laiz Academy Yaoundé)">Cours individuel régulier (Studio A Laiz Academy Yaoundé)</option>
-              <option value="Cours intensif bimensuel (2h consécutives)">Cours intensif bimensuel (2h consécutives)</option>
+              <option value="Cours intensif bimensuel (2 h consécutives)">Cours intensif bimensuel (2 h consécutives)</option>
               <option value="Atelier de groupe / Pratique collective">Atelier de groupe / Pratique collective</option>
               <option value="Accompagnement à distance / Visioconférence">Accompagnement à distance / Visioconférence</option>
             </select>

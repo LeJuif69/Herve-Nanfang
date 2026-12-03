@@ -7,7 +7,7 @@ export default function LeadMagnetForm() {
   const [name, setName] = useState("");
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
   const whatsappUrl = `https://wa.me/${SITE.phones[0].whatsapp}?text=${encodeURIComponent(
-    "Bonjour Hervé, je souhaite recevoir le Guide du Musicien Augmenté™.",
+    "Bonjour Hervé, je souhaite recevoir l’Extrait Officiel du Manuel LES ZIKOS®.",
   )}`;
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -95,7 +95,7 @@ export default function LeadMagnetForm() {
         data-testid="lm-submit"
         className="w-full bg-gold text-ink font-semibold py-2 px-4 rounded hover:bg-gold/90 transition disabled:opacity-60"
       >
-        {status === "sending" ? "Envoi en cours…" : "Obtenir le PDF gratuitement →"}
+        {status === "sending" ? "Envoi en cours…" : "Recevoir l’extrait officiel →"}
       </button>
       {status === "error" && (
         <div className="space-y-2 text-center" role="alert">

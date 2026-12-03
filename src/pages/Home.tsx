@@ -167,7 +167,7 @@ const ACADEMY_TRACKS = [
     linkLabel: 'Voir le référentiel',
   },
   {
-    level: '5 disciplines',
+    level: '6 disciplines',
     title: 'A Laiz Academy (ex-RMA)',
     text: 'Cours individuels, ateliers collectifs et programme « Vacances Utiles » restitué sur scène.',
     link: '/rma',
@@ -476,7 +476,7 @@ export default function Home() {
                   <span>WhatsApp direct · {SITE.phones[0].display} ↗</span>
                 </a>
                 <span className="hidden text-ivory/30 sm:inline">•</span>
-                <span>Réponse chiffrée sous 48h ouvrées · Yaoundé, Afrique & International</span>
+                <span>Réponse chiffrée sous 48 h ouvrées · Yaoundé, Afrique & International</span>
               </div>
             </Reveal>
           </div>
@@ -929,7 +929,7 @@ export default function Home() {
         <Container>
           <Eyebrow>Obtenez votre guide gratuit</Eyebrow>
           <Display size="lg" className="mb-6">
-            Rejoignez notre newsletter et recevez le PDF "Lead Magnet" instantanément
+            Rejoignez les Carnets privés et recevez l’Extrait Officiel du Manuel LES ZIKOS®
           </Display>
           <LeadMagnetForm />
         </Container>

@@ -58,7 +58,7 @@ ${selectedConference.techRequirements}
 
         <div className="text-right">
           <span className="text-[0.68rem] uppercase tracking-wider text-ivory/50 block">Réactivité</span>
-          <span className="font-mono text-xs font-semibold text-gold">Réponse sous 48h ouvrées</span>
+          <span className="font-mono text-xs font-semibold text-gold">Réponse sous 48 h ouvrées</span>
         </div>
       </div>
 

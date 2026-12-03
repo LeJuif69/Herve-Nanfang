@@ -84,7 +84,7 @@ const TECH_RIDERS: TechRider[] = [
     id: 'band',
     title: 'Rider 03 — Quartet Live Band',
     subtitle: 'Clavier, Basse, Batterie / Percussions traditionnelles & Voix',
-    duration: 'Concert de 60 à 90 minutes (ou soirée de gala)',
+    duration: 'Concert de 1 h à 1 h 30 (ou soirée de gala)',
     stageFootprint: '5 m × 3.5 m minimum',
     soundRequirements: [
       'Système de diffusion de façade dimensionné selon jauge salle (stéréo + subwoofers)',

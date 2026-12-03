@@ -17,7 +17,7 @@ const CONTENT: Record<Kind, { title: string; eyebrow: string; path: string; lead
         h: 'Éditeur du site',
         p: [
           `Le présent site est édité à titre personnel et professionnel par Hervé Nanfang, musicologue, artiste-musicien, pédagogue et ingénieur du son.`,
-          `Contact général : ${SITE.phones.map((phone) => phone.display).join(' · ')} — ${SITE.city}. Contact académique & A Laiz Academy (RMA) : ${SITE.emailRma}.`,
+          `Contact général : ${SITE.emailContact} · ${SITE.phones.map((phone) => phone.display).join(' · ')} — ${SITE.city}. Contact académique & A Laiz Academy : ${SITE.emailRma}.`,
           'Direction de la publication, éditoriale et artistique : Hervé Nanfang. Toute demande administrative, institutionnelle ou contractuelle peut être adressée directement aux coordonnées officielles ci-dessus.',
         ],
       },
@@ -66,7 +66,7 @@ const CONTENT: Record<Kind, { title: string; eyebrow: string; path: string; lead
         p: [
           'Le site fait appel à des régies et partenaires publicitaires tiers, notamment Google AdSense, pour diffuser des annonces sur certaines pages éditoriales (Journal).',
           'Des fournisseurs tiers, y compris Google, utilisent des cookies pour diffuser des annonces pertinentes en fonction des visites antérieures d’un internaute sur le présent site web ou sur d’autres sites internet.',
-          'Grâce aux cookies publicitaires, Google et ses partenaires adaptent les annonces diffusées auprès des visiteurs en fonction de leur navigation sur vos sites et/ou d’autres sites du web.',
+          'Grâce aux cookies publicitaires, Google et ses partenaires adaptent les annonces diffusées auprès des visiteurs en fonction de leur navigation sur ce site et/ou d’autres sites du web.',
           'Vous pouvez désactiver la personnalisation des annonces à tout moment en consultant les Paramètres des annonces Google (https://adssettings.google.com) ou en visitant le portail interprofessionnel www.aboutads.info.',
         ],
       },
@@ -74,7 +74,7 @@ const CONTENT: Record<Kind, { title: string; eyebrow: string; path: string; lead
         h: 'Base légale et durée de conservation',
         p: [
           'Le traitement des demandes de contact repose sur votre consentement explicite ainsi que sur l’intérêt légitime à vous fournir un devis, un diagnostic ou un échange de cadrage artistique.',
-          'Les demandes enregistrées via les formulaires sont conservées pendant la durée nécessaire au suivi de la relation professionnelle ou archivées conformément aux obligations administratives.',
+          'Les demandes enregistrées via les formulaires sont conservées pendant trois ans après le dernier échange professionnel, puis supprimées ou anonymisées.',
         ],
       },
       {
@@ -145,9 +145,6 @@ export default function Legal({ kind }: { kind: Kind }) {
             </Reveal>
           ))}
           <Rule className="mt-12" />
-          <p className="mt-6 text-xs uppercase tracking-[0.18em] text-ivory/30">
-            Document à valider juridiquement avant mise en ligne publique.
-          </p>
         </div>
       </Section>
     </>

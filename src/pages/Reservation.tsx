@@ -55,7 +55,7 @@ const RESERVATION_TRACKS: TrackMeta[] = [
     shortLabel: 'Prestation live',
     summary:
       'Piano-bar hôtelier, dîner diplomatique, gala corporate ou cérémonie privée (Solo, Duo piano-voix ou Live Band).',
-    deliverableHint: 'Proposition de répertoire sur mesure (+440 titres) & devis chiffré sous 48h ouvrées.',
+    deliverableHint: 'Proposition de répertoire sur mesure (+440 titres) & devis chiffré sous 48 h ouvrées.',
     exploreTo: '/musique#pianobariste',
     exploreLabel: 'Voir les formules & le répertoire',
     whatsappIntro:
@@ -83,7 +83,7 @@ const RESERVATION_TRACKS: TrackMeta[] = [
     shortLabel: 'Conférence',
     summary:
       'Intervention sur Le Musicien Augmenté™, l’IA musicale, la pédagogie ou la musicologie avec démonstration au piano.',
-    deliverableHint: 'Programme détaillé, fiche technique salle et conditions d’intervention transmis sous 48h.',
+    deliverableHint: 'Programme détaillé, fiche technique salle et conditions d’intervention transmis sous 48 h.',
     exploreTo: '/conferences',
     exploreLabel: 'Consulter les 6 conférences',
     whatsappIntro:
@@ -831,7 +831,7 @@ export default function Reservation() {
                       className="mt-0.5 h-3.5 w-3.5 accent-gold"
                     />
                     <span>
-                      (Facultatif) Je souhaite également recevoir les carnets de recherche, analyses et actualités du <em>Musicien Augmenté™</em> (désinscription possible à tout moment).
+                      (Facultatif) Je souhaite également recevoir les carnets de recherche et les actualités de <em>Musicien Augmenté™</em> (désinscription possible à tout moment).
                     </span>
                   </label>
                 </div>

@@ -150,7 +150,7 @@ export default function AudioStageConsole() {
             />
           </span>
           <span className="font-mono text-xs uppercase tracking-widest text-gold font-bold">
-            Console de Diffusion Acoustique Live
+            Démonstration sonore Web Audio
           </span>
           <span className="rounded bg-white/5 border border-white/10 px-2 py-0.5 text-[0.62rem] font-mono text-ivory/60">
             Web Audio 24-bit
@@ -198,7 +198,7 @@ export default function AudioStageConsole() {
 
           {currentTrack?.sceneContext && (
             <p className="mt-2.5 text-[0.72rem] text-ivory/45 italic border-l border-gold/40 pl-2.5">
-              « {currentTrack.sceneContext} »
+              « {currentTrack.status === 'acoustic_demo' && !currentTrack.src ? 'Illustration sonore générée — ' : ''}{currentTrack.sceneContext} »
             </p>
           )}
         </div>

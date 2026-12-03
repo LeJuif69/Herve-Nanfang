@@ -46,7 +46,7 @@ export const CONFERENCES: Conference[] = [
       'Ce que la révolution du home-studio et de la MAO dans les années 90–2000 a appris au monde musical — et ce que la révolution de l’IA va exiger de lui, en compétences, en organisation et en lucidité économique.',
     audience: 'Entreprises créatives, syndicats professionnels, institutions, agences audiovisuelles & étudiants',
     formats: ['Conférence plénière', 'Table ronde / Keynote d’ouverture', 'Séminaire stratégique'],
-    duration: '60 à 90 minutes',
+    duration: '1 h à 1 h 30',
     objectives: [
       'Analyser les cycles d’adoption technologique en musique : synthétiseurs, échantillonneurs, home-studio et IA générative.',
       'Comprendre la mutation de la chaîne de valeur : pourquoi le mastering et l’arrangement automatisés ne remplacent pas la direction artistique.',
@@ -116,7 +116,7 @@ export const CONFERENCES: Conference[] = [
     deliverables: [
       'Cahier d’exercices « Architecture de marque musicale ».',
       'Structure type d’un dossier de presse d’artiste haut de gamme.',
-      'Passerelle d’application : passer à l’action via notre offre d’accompagnement Conseil & Marque (/services#strategie-digitale).',
+      'Passerelle d’application : poursuivre avec l’offre Conseil & Stratégie de marque culturelle.',
     ],
     techRequirements: 'Vidéoprojecteur HDMI, sonorisation, micro sans fil.',
   },
